@@ -1,0 +1,66 @@
+Open Watcom Linker Version 2.0 beta Oct 23 2026 05:36:00 (64-bit)
+Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+Portions Copyright (c) 1985-2002 Sybase, Inc. All Rights Reserved.
+Created on:       26/11/27 18:47:02
+Executable Image: ../bin/salary.exe
+creating a DOS executable
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+TABLEFRAME                      0123:0000            00000150
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+STACKSEG               STACK          AUTO           0000:0000       00001000
+_TEXT                  CODE           AUTO           0100:0000       0000011b
+DATA                   DATA           AUTO           0112:0000       000000d2
+PRINTDATA              DATA           AUTO           0112:00e0       00000024
+TABLE                  TABLE          TABLEFRAME     0123:0000       00000150
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+Module: ..\.build\main.obj(..\.build\main.obj)
+0100:0000*     start
+Module: ..\.build\data.obj(..\.build\data.obj)
+0112:0000      years
+0112:0054      revenues
+0112:00a8      staff
+0123:0000      table_records
+Module: ..\.build\compute.obj(..\.build\compute.obj)
+0100:000c      build_table
+Module: ..\.build\display.obj(..\.build\display.obj)
+0100:006c      display_table
+Module: ..\.build\numbers.obj(..\.build\numbers.obj)
+0100:00d8      print_u32
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  1000 (4096.)
+Memory size:  1380 (4992.)
+Entry point address: 0100:0000
+Link time: 00:00.02

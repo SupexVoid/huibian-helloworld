@@ -10,6 +10,10 @@
 | 二、ASCII 表 | [02_ascii_table](02_ascii_table) | 每行输出 13 个小写字母；LOOP 双重循环；条件转移指令；C 反汇编分析 |
 | 三、求和 | [03_sum](03_sum) | 寄存器、数据段和栈内存三种结果存储方式；十进制转换；输入 1～100 的整数求和 |
 | 四、九九乘法表 | [04_multiplication](04_multiplication) | 倒三角乘法表；MUL；CALL/RET；过程调用中的寄存器保护与恢复 |
+| 五、递归斐波那契数列 | [05_fibonacci](05_fibonacci) | 1～100 精确大整数；线性递归；栈空间与 DEBUG 单步；C 反汇编 |
+| 六、公历月历 | [06_calendar](06_calendar) | 1900～2099 公历；双代码段；寄存器、数据段与栈传参；C 反汇编 |
+| 七、多模块月历 | [07_calendar_modules](07_calendar_modules) | 四个独立模块；PUBLIC/EXTRN；宏；近、远调用与跳转的机器码比较 |
+| 八、工资计算 | [08_salary](08_salary) | 21 年数据；16 字节 TABLE 记录；DWORD 收入与除法；模块化输出 |
 
 ## 实验环境
 
@@ -39,7 +43,7 @@ python scripts/build.py --watcom C:\WATCOM
 python scripts/run_dos.py --dosbox C:\DOSBox\dosbox.exe
 ```
 
-构建脚本生成 11 个 EXE 及反汇编清单；实验一的 COM 通过 DEBUG 的 `e`、`w` 命令生成，操作步骤见该实验说明。运行脚本在 DOSBox 中批量执行程序，将输出保存到各实验的 `results/`，并核对结果与格式。脚本使用 Python 标准库，中间文件存放于 `.build/` 和 `.run/`。
+实验一至四的构建脚本生成 11 个 EXE 及反汇编清单；实验一的 COM 通过 DEBUG 的 `e`、`w` 命令生成，操作步骤见该实验说明。运行脚本在 DOSBox 中批量执行程序，将输出保存到各实验的 `results/`，并核对结果与格式。脚本使用 Python 标准库，中间文件存放于 `.build/` 和 `.run/`。
 
 也可在 DOSBox 中挂载实验目录，进入相应的 `bin` 文件夹运行。以下以求和实验为例，挂载路径应替换为本机路径：
 
@@ -54,6 +58,20 @@ sumn
 ```
 
 `sumn` 读取 1～100 的整数并输出求和结果。其他实验的程序分别为 `hello`、`helloe`、`ascloop`、`ascjump`、`ascii_c`、`sum_c`、`mult` 和 `mult_c`。程序使用 DOS 中断，在 DOS 或 DOSBox 中运行。各实验说明另列出单独编译和 DEBUG 调试命令。
+
+## 实验五至八的构建与调试
+
+```powershell
+python scripts/build_advanced.py --watcom C:\WATCOM
+python scripts/run_advanced.py --dosbox C:\DOSBox\dosbox.exe
+python scripts/verify_advanced.py
+```
+
+`--only 5`、`--only 6`、`--only 7`、`--only 8` 可分别构建或运行相应实验。各目录的 `build.json` 列出独立目标模块与链接次序。Fibonacci 以六个 base-10000 字保存大整数，F(100) 精确值为 `354224848179261915075`；月历按公历规则处理 1900 与 2000 年二月；工资表始终保留二进制 DWORD/WORD 字段。
+
+实验五附递归 CALL/RET 的 DEBUG 单步记录；实验七的调用观察程序使用显式代码地址帧和 `OPTION NOFARCALLS`，保留实际 FAR CALL 机器码，记录 CS、IP、SP 及返回地址。实验八附 336 字节表内存转储与无符号双字十进制边界测试。各题的 `DEVELOPMENT_LOG.md` 记录本题的定位、修正和复核过程。
+
+2026-11-27 的统一运行包括 **7445 次 DOS 程序执行**：汇编/C Fibonacci 共 200 个合法输入及 16 个错误后恢复用例；双代码段汇编、C、多模块汇编三种月历各 2400 个月，共 7200 个月份及 27 个错误后恢复用例；另含调用演示和工资表程序。八组新实验检查全部通过，证据见[运行摘要](docs/debugging/2026-11-27-advanced-run.json)与[测试记录](docs/debugging/2026-11-27-advanced-tests.txt)。DEBUG 会话、工资表内存和数值边界检查另见各实验目录。
 
 ## 实验结果与分析
 

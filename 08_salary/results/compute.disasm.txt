@@ -1,0 +1,58 @@
+Module: compute.asm
+GROUP: 'TABLEFRAME' TABLE
+
+Segment: DATA PARA USE16 00000000 bytes
+
+Segment: TABLE PARA USE16 00000000 bytes
+
+Segment: _TEXT WORD USE16 0000005F bytes
+0000				build_table:
+0000  50				push		ax
+0001  53				push		bx
+0002  51				push		cx
+0003  52				push		dx
+0004  56				push		si
+0005  57				push		di
+0006  55				push		bp
+0007  1E				push		ds
+0008  06				push		es
+0009  B8 00 00				mov		ax,seg years
+000C  8E D8				mov		ds,ax
+000E  B8 00 00				mov		ax,seg table_records
+0011  8E C0				mov		es,ax
+0013  33 F6				xor		si,si
+0015  33 DB				xor		bx,bx
+0017  BF 00 00				mov		di,offset table_records
+001A  B9 15 00				mov		cx,0x0015
+001D				L$1:
+001D  8B 84 00 00			mov		ax,DATA:years[si]
+0021  26 89 05				mov		es:[di],ax
+0024  8B 84 02 00			mov		ax,DATA:years+0x2[si]
+0028  26 89 45 02			mov		es:0x2[di],ax
+002C  8B 84 00 00			mov		ax,DATA:revenues[si]
+0030  8B 94 02 00			mov		dx,DATA:revenues+0x2[si]
+0034  26 89 45 05			mov		es:0x5[di],ax
+0038  26 89 55 07			mov		es:0x7[di],dx
+003C  8B AF 00 00			mov		bp,DATA:staff[bx]
+0040  26 89 6D 0A			mov		es:0xa[di],bp
+0044  F7 F5				div		bp
+0046  26 89 45 0D			mov		es:0xd[di],ax
+004A  83 C6 04				add		si,0x0004
+004D  83 C3 02				add		bx,0x0002
+0050  83 C7 10				add		di,0x0010
+0053  E2 C8				loop		L$1
+0055  07				pop		es
+0056  1F				pop		ds
+0057  5D				pop		bp
+0058  5F				pop		di
+0059  5E				pop		si
+005A  5A				pop		dx
+005B  59				pop		cx
+005C  5B				pop		bx
+005D  58				pop		ax
+005E  C3				ret
+
+Routine Size: 95 bytes,    Routine Base: _TEXT + 0000
+
+No disassembly errors
+

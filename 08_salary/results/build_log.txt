@@ -1,0 +1,21 @@
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\main.obj main.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/main.disasm.txt ..\.build\main.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\data.obj data.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/data.disasm.txt ..\.build\data.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\compute.obj compute.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/compute.disasm.txt ..\.build\compute.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\display.obj display.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/display.disasm.txt ..\.build\display.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\numbers.obj numbers.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/numbers.disasm.txt ..\.build\numbers.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=4096 option map=../results/salary.map name ../bin/salary.exe option nofarcalls file ..\.build\main.obj file ..\.build\data.obj file ..\.build\compute.obj file ..\.build\display.obj file ..\.build\numbers.obj

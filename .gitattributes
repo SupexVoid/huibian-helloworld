@@ -9,3 +9,4 @@
 **/results/*.txt -text
 *.exe binary
 *.com binary
+*.bin binary

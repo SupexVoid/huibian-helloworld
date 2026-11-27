@@ -1,0 +1,15 @@
+Executing 7445 DOS programs; stage advanced-c2de5ecf4f
+{"date": "2026-11-27", "executed_programs": 7445, "fibonacci_inputs": 200, "calendar_months": 7200, "status": "passed"}
+test_calendar_full_range_and_invalid_input (__main__.AdvancedResults.test_calendar_full_range_and_invalid_input) ... ok
+test_calendar_modular (__main__.AdvancedResults.test_calendar_modular) ... ok
+test_calendar_single_and_c (__main__.AdvancedResults.test_calendar_single_and_c) ... ok
+test_fibonacci_all_inputs_and_large_value (__main__.AdvancedResults.test_fibonacci_all_inputs_and_large_value) ... ok
+test_fibonacci_invalid_input (__main__.AdvancedResults.test_fibonacci_invalid_input) ... ok
+test_real_near_far_stack_trace (__main__.AdvancedResults.test_real_near_far_stack_trace) ... ok
+test_salary_all_rows (__main__.AdvancedResults.test_salary_all_rows) ... ok
+test_salary_binary_layout (__main__.AdvancedResults.test_salary_binary_layout) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+OK

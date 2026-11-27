@@ -1,0 +1,55 @@
+Module: numbers.asm
+
+Segment: _TEXT WORD USE16 00000043 bytes
+0000				print_u32:
+0000  50				push		ax
+0001  53				push		bx
+0002  51				push		cx
+0003  52				push		dx
+0004  56				push		si
+0005  57				push		di
+0006  55				push		bp
+0007  8B E9				mov		bp,cx
+0009  33 FF				xor		di,di
+000B  BB 0A 00				mov		bx,0x000a
+000E				L$1:
+000E  8B F0				mov		si,ax
+0010  8B C2				mov		ax,dx
+0012  33 D2				xor		dx,dx
+0014  F7 F3				div		bx
+0016  96				xchg		ax,si
+0017  F7 F3				div		bx
+0019  52				push		dx
+001A  47				inc		di
+001B  8B D6				mov		dx,si
+001D  0B F0				or		si,ax
+001F  75 ED				jne		L$1
+0021  8B CD				mov		cx,bp
+0023  2B CF				sub		cx,di
+0025  76 08				jbe		L$3
+0027				L$2:
+0027  B2 20				mov		dl,0x20
+0029  B4 02				mov		ah,0x02
+002B  CD 21				int		0x21
+002D  E2 F8				loop		L$2
+002F				L$3:
+002F  8B CF				mov		cx,di
+0031				L$4:
+0031  5A				pop		dx
+0032  80 C2 30				add		dl,0x30
+0035  B4 02				mov		ah,0x02
+0037  CD 21				int		0x21
+0039  E2 F6				loop		L$4
+003B  5D				pop		bp
+003C  5F				pop		di
+003D  5E				pop		si
+003E  5A				pop		dx
+003F  59				pop		cx
+0040  5B				pop		bx
+0041  58				pop		ax
+0042  C3				ret
+
+Routine Size: 67 bytes,    Routine Base: _TEXT + 0000
+
+No disassembly errors
+

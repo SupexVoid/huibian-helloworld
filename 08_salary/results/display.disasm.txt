@@ -1,0 +1,71 @@
+Module: display.asm
+GROUP: 'TABLEFRAME' TABLE
+
+Segment: TABLE PARA USE16 00000000 bytes
+
+Segment: PRINTDATA PARA USE16 00000024 bytes
+0000				L$1:
+0000  59 65 61 72 20 20 20 52 65 76 65 6E 75 65 20 20 Year   Revenue  
+0010  20 53 74 61 66 66 20 20 50 65 72 20 63 61 70 69  Staff  Per capi
+0020  74 61 0D 0A                                     ta..
+
+Segment: _TEXT WORD USE16 0000006C bytes
+0000				display_table:
+0000  50				push		ax
+0001  53				push		bx
+0002  51				push		cx
+0003  52				push		dx
+0004  56				push		si
+0005  55				push		bp
+0006  1E				push		ds
+0007  B8 00 00				mov		ax,PRINTDATA
+000A  8E D8				mov		ds,ax
+000C  BA 00 00				mov		dx,offset L$1
+000F  B9 24 00				mov		cx,0x0024
+0012  BB 01 00				mov		bx,0x0001
+0015  B4 40				mov		ah,0x40
+0017  CD 21				int		0x21
+0019  B8 00 00				mov		ax,seg table_records
+001C  8E D8				mov		ds,ax
+001E  BE 00 00				mov		si,offset table_records
+0021  BD 15 00				mov		bp,0x0015
+0024				L$2:
+0024  8B D6				mov		dx,si
+0026  B9 04 00				mov		cx,0x0004
+0029  BB 01 00				mov		bx,0x0001
+002C  B4 40				mov		ah,0x40
+002E  CD 21				int		0x21
+0030  8B 44 05				mov		ax,0x5[si]
+0033  8B 54 07				mov		dx,0x7[si]
+0036  B9 0A 00				mov		cx,0x000a
+0039  E8 00 00				call		print_u32
+003C  8B 44 0A				mov		ax,0xa[si]
+003F  33 D2				xor		dx,dx
+0041  B9 08 00				mov		cx,0x0008
+0044  E8 00 00				call		print_u32
+0047  8B 44 0D				mov		ax,0xd[si]
+004A  33 D2				xor		dx,dx
+004C  B9 0C 00				mov		cx,0x000c
+004F  E8 00 00				call		print_u32
+0052  B2 0D				mov		dl,0x0d
+0054  B4 02				mov		ah,0x02
+0056  CD 21				int		0x21
+0058  B2 0A				mov		dl,0x0a
+005A  B4 02				mov		ah,0x02
+005C  CD 21				int		0x21
+005E  83 C6 10				add		si,0x0010
+0061  4D				dec		bp
+0062  75 C0				jne		L$2
+0064  1F				pop		ds
+0065  5D				pop		bp
+0066  5E				pop		si
+0067  5A				pop		dx
+0068  59				pop		cx
+0069  5B				pop		bx
+006A  58				pop		ax
+006B  C3				ret
+
+Routine Size: 108 bytes,    Routine Base: _TEXT + 0000
+
+No disassembly errors
+

@@ -1,0 +1,17 @@
+Module: main.asm
+
+Segment: STACKSEG PARA USE16 00000100 bytes
+
+BSS Size: 256 bytes
+
+Segment: _TEXT WORD USE16 0000000B bytes
+0000				start:
+0000  E8 00 00				call		build_table
+0003  E8 00 00				call		display_table
+0006  B8 00 4C				mov		ax,0x4c00
+0009  CD 21				int		0x21
+
+Routine Size: 11 bytes,    Routine Base: _TEXT + 0000
+
+No disassembly errors
+
