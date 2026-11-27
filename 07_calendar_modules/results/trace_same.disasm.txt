@@ -1,0 +1,11 @@
+Module: trace_same.asm
+
+Segment: TRACECODE PARA USE16 00000002 bytes
+0000				linked_near:
+0000  90				nop
+0001  C3				ret
+
+Routine Size: 2 bytes,    Routine Base: TRACECODE + 0000
+
+No disassembly errors
+

@@ -1,0 +1,31 @@
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\main.obj main.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/main.disasm.txt ..\.build\main.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\data.obj data.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/data.disasm.txt ..\.build\data.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\datecalc.obj datecalc.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/datecalc.disasm.txt ..\.build\datecalc.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\dateio.obj dateio.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/dateio.disasm.txt ..\.build\dateio.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=4096 option map=../results/calmod.map name ../bin/calmod.exe option nofarcalls file ..\.build\main.obj file ..\.build\data.obj file ..\.build\datecalc.obj file ..\.build\dateio.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\trace_main.obj trace_main.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/trace_main.disasm.txt ..\.build\trace_main.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\trace_same.obj trace_same.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/trace_same.disasm.txt ..\.build\trace_same.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\trace_far.obj trace_far.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/trace_far.disasm.txt ..\.build\trace_far.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=4096 option map=../results/calltest.map name ../bin/calltest.exe option nofarcalls file ..\.build\trace_main.obj file ..\.build\trace_same.obj file ..\.build\trace_far.obj

@@ -1,0 +1,80 @@
+Module: datecalc.asm
+GROUP: 'CALCFRAME' CALCCODE
+
+Segment: DATASEG PARA USE16 00000000 bytes
+
+Segment: CALCCODE PARA USE16 00000090 bytes
+0000				compute_calendar:
+0000  53				push		bx
+0001  52				push		dx
+0002  56				push		si
+0003  57				push		di
+0004  55				push		bp
+0005  8B E8				mov		bp,ax
+0007  C7 06 00 00 00 00			mov		word ptr DATASEG:leap_year,0x0000
+000D  33 D2				xor		dx,dx
+000F  BB 90 01				mov		bx,0x0190
+0012  F7 F3				div		bx
+0014  0B D2				or		dx,dx
+0016  74 14				je		L$1
+0018  8B C5				mov		ax,bp
+001A  33 D2				xor		dx,dx
+001C  BB 64 00				mov		bx,0x0064
+001F  F7 F3				div		bx
+0021  0B D2				or		dx,dx
+0023  74 0D				je		L$2
+0025  8B C5				mov		ax,bp
+0027  83 E0 03				and		ax,0x0003
+002A  75 06				jne		L$2
+002C				L$1:
+002C  C7 06 00 00 01 00			mov		word ptr DATASEG:leap_year,0x0001
+0032				L$2:
+0032  8B 36 00 00			mov		si,DATASEG:input_month
+0036  4E				dec		si
+0037  33 C9				xor		cx,cx
+0039  8A 8C 00 00			mov		cl,DATASEG:month_lengths[si]
+003D  83 FE 01				cmp		si,0x0001
+0040  75 04				jne		L$3
+0042  03 0E 00 00			add		cx,DATASEG:leap_year
+0046				L$3:
+0046  89 0E 00 00			mov		DATASEG:month_days,cx
+004A  83 3E 00 00 03			cmp		word ptr DATASEG:input_month,0x0003
+004F  73 01				jae		L$4
+0051  4D				dec		bp
+0052				L$4:
+0052  8B FD				mov		di,bp
+0054  8B C5				mov		ax,bp
+0056  33 D2				xor		dx,dx
+0058  BB 04 00				mov		bx,0x0004
+005B  F7 F3				div		bx
+005D  03 F8				add		di,ax
+005F  8B C5				mov		ax,bp
+0061  33 D2				xor		dx,dx
+0063  BB 64 00				mov		bx,0x0064
+0066  F7 F3				div		bx
+0068  2B F8				sub		di,ax
+006A  8B C5				mov		ax,bp
+006C  33 D2				xor		dx,dx
+006E  BB 90 01				mov		bx,0x0190
+0071  F7 F3				div		bx
+0073  03 F8				add		di,ax
+0075  33 C0				xor		ax,ax
+0077  8A 84 00 00			mov		al,DATASEG:weekday_offsets[si]
+007B  03 C7				add		ax,di
+007D  40				inc		ax
+007E  33 D2				xor		dx,dx
+0080  BB 07 00				mov		bx,0x0007
+0083  F7 F3				div		bx
+0085  8B C2				mov		ax,dx
+0087  A3 00 00				mov		DATASEG:first_weekday,ax
+008A  5D				pop		bp
+008B  5F				pop		di
+008C  5E				pop		si
+008D  5A				pop		dx
+008E  5B				pop		bx
+008F  CB				retf
+
+Routine Size: 144 bytes,    Routine Base: CALCCODE + 0000
+
+No disassembly errors
+

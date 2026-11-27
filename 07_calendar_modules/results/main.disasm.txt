@@ -1,0 +1,23 @@
+Module: main.asm
+GROUP: 'MAINFRAME' CALMAIN
+
+Segment: DATASEG PARA USE16 00000000 bytes
+
+Segment: CALSTACK PARA USE16 00000800 bytes
+
+BSS Size: 2048 bytes
+
+Segment: CALMAIN PARA USE16 0000001C bytes
+0000  B8 00 00				mov		ax,seg input_year
+0003  8E D8				mov		ds,ax
+0005  9A 00 00 00 00			call		read_date
+000A  A1 00 00				mov		ax,DATASEG:input_year
+000D  9A 00 00 00 00			call		compute_calendar
+0012  9A 00 00 00 00			call		show_month
+0017  B8 00 4C				mov		ax,0x4c00
+001A  CD 21				int		0x21
+
+Routine Size: 28 bytes,    Routine Base: CALMAIN + 0000
+
+No disassembly errors
+

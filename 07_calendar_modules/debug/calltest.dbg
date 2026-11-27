@@ -1,0 +1,25 @@
+r
+u cs:ip l 30
+t
+t
+r
+t
+d ss:sp l 8
+t
+t
+r
+t
+d ss:sp l 8
+t
+t
+r
+t
+d ss:sp l 8
+u cs:0000 l 7
+t
+t
+r
+u cs:ip l 30
+u cs:00bf l 5
+g
+q

@@ -1,0 +1,264 @@
+Module: dateio.asm
+GROUP: 'IOFRAME' CALIO
+
+Segment: DATASEG PARA USE16 00000000 bytes
+
+Segment: CALIO PARA USE16 000001C3 bytes
+0000				read_date:
+0000  50				push		ax
+0001  53				push		bx
+0002  51				push		cx
+0003  52				push		dx
+0004  56				push		si
+0005  57				push		di
+0006  E8 DA 00				call		read_year_month
+0009  5F				pop		di
+000A  5E				pop		si
+000B  5A				pop		dx
+000C  59				pop		cx
+000D  5B				pop		bx
+000E  58				pop		ax
+000F  CB				retf
+
+Routine Size: 16 bytes,    Routine Base: CALIO + 0000
+
+0010				show_month:
+0010  50				push		ax
+0011  53				push		bx
+0012  51				push		cx
+0013  52				push		dx
+0014  56				push		si
+0015  57				push		di
+0016  E8 36 01				call		render_calendar
+0019  5F				pop		di
+001A  5E				pop		si
+001B  5A				pop		dx
+001C  59				pop		cx
+001D  5B				pop		bx
+001E  58				pop		ax
+001F  CB				retf
+0020				print_uint:
+0020  50				push		ax
+0021  53				push		bx
+0022  51				push		cx
+0023  52				push		dx
+0024  33 C9				xor		cx,cx
+0026  BB 0A 00				mov		bx,0x000a
+0029				L$1:
+0029  33 D2				xor		dx,dx
+002B  F7 F3				div		bx
+002D  52				push		dx
+002E  41				inc		cx
+002F  0B C0				or		ax,ax
+0031  75 F6				jne		L$1
+0033				L$2:
+0033  5A				pop		dx
+0034  80 C2 30				add		dl,0x30
+0037  E8 07 00				call		put_char
+003A  E2 F7				loop		L$2
+003C  5A				pop		dx
+003D  59				pop		cx
+003E  5B				pop		bx
+003F  58				pop		ax
+0040  C3				ret
+0041				put_char:
+0041  50				push		ax
+0042  52				push		dx
+0043  B4 02				mov		ah,0x02
+0045  CD 21				int		0x21
+0047  5A				pop		dx
+0048  58				pop		ax
+0049  C3				ret
+004A				print_string:
+004A  50				push		ax
+004B  B4 09				mov		ah,0x09
+004D  CD 21				int		0x21
+004F  58				pop		ax
+0050  C3				ret
+0051				new_line:
+0051  9C				pushf
+0052  52				push		dx
+0053  B2 0D				mov		dl,0x0d
+0055  E8 E9 FF				call		put_char
+0058  B2 0A				mov		dl,0x0a
+005A  E8 E4 FF				call		put_char
+005D  5A				pop		dx
+005E  9D				popf
+005F  C3				ret
+0060				read_number:
+0060  53				push		bx
+0061  51				push		cx
+0062  52				push		dx
+0063  56				push		si
+0064  57				push		di
+0065  33 F6				xor		si,si
+0067  33 FF				xor		di,di
+0069  33 C9				xor		cx,cx
+006B				L$3:
+006B  51				push		cx
+006C  33 DB				xor		bx,bx
+006E  BA 00 00				mov		dx,offset input_byte
+0071  B9 01 00				mov		cx,0x0001
+0074  B4 3F				mov		ah,0x3f
+0076  CD 21				int		0x21
+0078  59				pop		cx
+0079  72 04				jb		L$4
+007B  0B C0				or		ax,ax
+007D  75 05				jne		L$5
+007F				L$4:
+007F  B8 00 4C				mov		ax,0x4c00
+0082  CD 21				int		0x21
+0084				L$5:
+0084  A0 00 00				mov		al,DATASEG:input_byte
+0087  80 3E 00 00 00			cmp		byte ptr DATASEG:skip_lf,0x00
+008C  74 09				je		L$6
+008E  C6 06 00 00 00			mov		byte ptr DATASEG:skip_lf,0x00
+0093  3C 0A				cmp		al,0x0a
+0095  74 D4				je		L$3
+0097				L$6:
+0097  3C 0D				cmp		al,0x0d
+0099  75 07				jne		L$7
+009B  C6 06 00 00 01			mov		byte ptr DATASEG:skip_lf,0x01
+00A0  EB 2D				jmp		L$9
+00A2				L$7:
+00A2  3C 0A				cmp		al,0x0a
+00A4  74 29				je		L$9
+00A6  41				inc		cx
+00A7  83 F9 04				cmp		cx,0x0004
+00AA  77 1B				ja		L$8
+00AC  3C 30				cmp		al,0x30
+00AE  72 17				jb		L$8
+00B0  3C 39				cmp		al,0x39
+00B2  77 13				ja		L$8
+00B4  2C 30				sub		al,0x30
+00B6  32 E4				xor		ah,ah
+00B8  8B D8				mov		bx,ax
+00BA  8B C6				mov		ax,si
+00BC  BA 0A 00				mov		dx,0x000a
+00BF  F7 E2				mul		dx
+00C1  03 C3				add		ax,bx
+00C3  8B F0				mov		si,ax
+00C5  EB A4				jmp		L$3
+00C7				L$8:
+00C7  BF 01 00				mov		di,0x0001
+00CA  B9 05 00				mov		cx,0x0005
+00CD  EB 9C				jmp		L$3
+00CF				L$9:
+00CF  0B C9				or		cx,cx
+00D1  74 09				je		L$10
+00D3  0B FF				or		di,di
+00D5  75 05				jne		L$10
+00D7  8B C6				mov		ax,si
+00D9  F8				clc
+00DA  EB 01				jmp		L$11
+00DC				L$10:
+00DC  F9				stc
+00DD				L$11:
+00DD  5F				pop		di
+00DE  5E				pop		si
+00DF  5A				pop		dx
+00E0  59				pop		cx
+00E1  5B				pop		bx
+00E2  C3				ret
+00E3				read_year_month:
+00E3  BA 00 00				mov		dx,offset prompt_year
+00E6  E8 61 FF				call		print_string
+00E9  E8 74 FF				call		read_number
+00EC  E8 62 FF				call		new_line
+00EF  73 03				jae		L$12
+00F1  E9 0F 00				jmp		L$13
+00F4				L$12:
+00F4  3D 6C 07				cmp		ax,0x076c
+00F7  72 0A				jb		L$13
+00F9  3D 33 08				cmp		ax,0x0833
+00FC  77 05				ja		L$13
+00FE  A3 00 00				mov		DATASEG:input_year,ax
+0101  EB 09				jmp		L$14
+0103				L$13:
+0103  BA 00 00				mov		dx,offset error_year
+0106  E8 41 FF				call		print_string
+0109  E9 D7 FF				jmp		read_year_month
+010C				L$14:
+010C  BA 00 00				mov		dx,offset prompt_month
+010F  E8 38 FF				call		print_string
+0112  E8 4B FF				call		read_number
+0115  E8 39 FF				call		new_line
+0118  73 03				jae		L$15
+011A  E9 0E 00				jmp		L$16
+011D				L$15:
+011D  83 F8 01				cmp		ax,0x0001
+0120  72 09				jb		L$16
+0122  83 F8 0C				cmp		ax,0x000c
+0125  77 04				ja		L$16
+0127  A3 00 00				mov		DATASEG:input_month,ax
+012A  C3				ret
+012B				L$16:
+012B  BA 00 00				mov		dx,offset error_month
+012E  E8 19 FF				call		print_string
+0131  E9 D8 FF				jmp		L$14
+0134				print_day:
+0134  55				push		bp
+0135  8B EC				mov		bp,sp
+0137  50				push		ax
+0138  52				push		dx
+0139  8B 46 04				mov		ax,0x4[bp]
+013C  83 F8 0A				cmp		ax,0x000a
+013F  73 05				jae		L$17
+0141  B2 20				mov		dl,0x20
+0143  E8 FB FE				call		put_char
+0146				L$17:
+0146  E8 D7 FE				call		print_uint
+0149  5A				pop		dx
+014A  58				pop		ax
+014B  5D				pop		bp
+014C  C2 02 00				ret		0x0002
+014F				render_calendar:
+014F  A1 00 00				mov		ax,DATASEG:input_year
+0152  E8 CB FE				call		print_uint
+0155  B2 20				mov		dl,0x20
+0157  E8 E7 FE				call		put_char
+015A  8B 1E 00 00			mov		bx,DATASEG:input_month
+015E  4B				dec		bx
+015F  D1 E3				shl		bx,0x01
+0161  8B 97 00 00			mov		dx,DATASEG:month_names[bx]
+0165  E8 E2 FE				call		print_string
+0168  E8 E6 FE				call		new_line
+016B  BA 00 00				mov		dx,offset week_header
+016E  E8 D9 FE				call		print_string
+0171  8B 0E 00 00			mov		cx,DATASEG:first_weekday
+0175  89 0E 00 00			mov		DATASEG:render_column,cx
+0179  E3 0D				jcxz		L$19
+017B				L$18:
+017B  B2 20				mov		dl,0x20
+017D  E8 C1 FE				call		put_char
+0180  E8 BE FE				call		put_char
+0183  E8 BB FE				call		put_char
+0186  E2 F3				loop		L$18
+0188				L$19:
+0188  C7 06 00 00 01 00			mov		word ptr DATASEG:render_day,0x0001
+018E				L$20:
+018E  FF 36 00 00			push		word ptr DATASEG:render_day
+0192  E8 9F FF				call		print_day
+0195  FF 06 00 00			inc		word ptr DATASEG:render_column
+0199  A1 00 00				mov		ax,DATASEG:render_day
+019C  3B 06 00 00			cmp		ax,DATASEG:month_days
+01A0  74 1D				je		L$23
+01A2  83 3E 00 00 07			cmp		word ptr DATASEG:render_column,0x0007
+01A7  75 0B				jne		L$21
+01A9  E8 A5 FE				call		new_line
+01AC  C7 06 00 00 00 00			mov		word ptr DATASEG:render_column,0x0000
+01B2  EB 05				jmp		L$22
+01B4				L$21:
+01B4  B2 20				mov		dl,0x20
+01B6  E8 88 FE				call		put_char
+01B9				L$22:
+01B9  FF 06 00 00			inc		word ptr DATASEG:render_day
+01BD  EB CF				jmp		L$20
+01BF				L$23:
+01BF  E8 8F FE				call		new_line
+01C2  C3				ret
+
+Routine Size: 435 bytes,    Routine Base: CALIO + 0010
+
+No disassembly errors
+

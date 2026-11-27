@@ -1,0 +1,17 @@
+Module: trace_far.asm
+GROUP: 'TRACEOTHER' TRACEFAR
+
+Segment: TRACEFAR PARA USE16 00000007 bytes
+0000				remote_far:
+0000  90				nop
+0001  CB				retf
+
+Routine Size: 2 bytes,    Routine Base: TRACEFAR + 0000
+
+0002				remote_jump:
+0002  EA 00 00 00 00			jmp		main_exit
+
+Routine Size: 5 bytes,    Routine Base: TRACEFAR + 0002
+
+No disassembly errors
+

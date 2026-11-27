@@ -1,0 +1,79 @@
+Module: data.asm
+
+Segment: DATASEG PARA USE16 0000011B bytes
+0000				input_year:
+0000  00 00                                           ..
+0002				input_month:
+0002  00 00                                           ..
+0004				first_weekday:
+0004  00 00                                           ..
+0006				month_days:
+0006  00 00                                           ..
+0008				leap_year:
+0008  00 00                                           ..
+000A				render_day:
+000A  00 00                                           ..
+000C				render_column:
+000C  00 00                                           ..
+000E				input_byte:
+000E  00                                              .
+000F				skip_lf:
+000F  00                                              .
+0010				prompt_year:
+0010  59 65 61 72 20 28 31 39 30 30 2D 32 30 39 39 29 Year (1900-2099)
+0020  3A 20 24                                        : $
+0023				prompt_month:
+0023  4D 6F 6E 74 68 20 28 31 2D 31 32 29 3A 20 24    Month (1-12): $
+0032				error_year:
+0032  49 6E 76 61 6C 69 64 20 69 6E 70 75 74 3A 20 65 Invalid input: e
+0042  6E 74 65 72 20 79 65 61 72 20 31 39 30 30 2E 2E nter year 1900..
+0052  32 30 39 39 2E 0D 0A 24                         2099...$
+005A				error_month:
+005A  49 6E 76 61 6C 69 64 20 69 6E 70 75 74 3A 20 65 Invalid input: e
+006A  6E 74 65 72 20 6D 6F 6E 74 68 20 31 2E 2E 31 32 nter month 1..12
+007A  2E 0D 0A 24                                     ...$
+007E				week_header:
+007E  53 75 20 4D 6F 20 54 75 20 57 65 20 54 68 20 46 Su Mo Tu We Th F
+008E  72 20 53 61 0D 0A 24                            r Sa..$
+0095				month_lengths:
+0095  1F 1C 1F 1E 1F 1E 1F 1F 1E 1F 1E 1F             ............
+00A1				weekday_offsets:
+00A1  00 03 02 05 00 03 05 01 04 06 02 04             ............
+00AD				month_names:
+00AD  C5 00                                           DW	offset name_jan
+00AF  CD 00                                           DW	offset name_feb
+00B1  D6 00                                           DW	offset name_mar
+00B3  DC 00                                           DW	offset name_apr
+00B5  E2 00                                           DW	offset name_may
+00B7  E6 00                                           DW	offset name_jun
+00B9  EB 00                                           DW	offset name_jul
+00BB  F0 00                                           DW	offset name_aug
+00BD  F7 00                                           DW	offset name_sep
+00BF  01 01                                           DW	offset name_oct
+00C1  09 01                                           DW	offset name_nov
+00C3  12 01                                           DW	offset name_dec
+00C5				name_jan:
+00C5  4A 61 6E 75 61 72 79 24                         January$
+00CD				name_feb:
+00CD  46 65 62 72 75 61 72 79 24                      February$
+00D6				name_mar:
+00D6  4D 61 72 63 68 24                               March$
+00DC				name_apr:
+00DC  41 70 72 69 6C 24                               April$
+00E2				name_may:
+00E2  4D 61 79 24                                     May$
+00E6				name_jun:
+00E6  4A 75 6E 65 24                                  June$
+00EB				name_jul:
+00EB  4A 75 6C 79 24                                  July$
+00F0				name_aug:
+00F0  41 75 67 75 73 74 24                            August$
+00F7				name_sep:
+00F7  53 65 70 74 65 6D 62 65 72 24                   September$
+0101				name_oct:
+0101  4F 63 74 6F 62 65 72 24                         October$
+0109				name_nov:
+0109  4E 6F 76 65 6D 62 65 72 24                      November$
+0112				name_dec:
+0112  44 65 63 65 6D 62 65 72 24                      December$
+
