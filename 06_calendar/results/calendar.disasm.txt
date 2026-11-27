@@ -1,0 +1,398 @@
+Module: calendar.asm
+GROUP: 'MAINFRAME' MAINCODE
+GROUP: 'CALCFRAME' CALCCODE
+
+Segment: STACKSEG PARA USE16 00000200 bytes
+
+BSS Size: 512 bytes
+
+Segment: DATASEG PARA USE16 0000011B bytes
+0000				L$1:
+0000  00 00                                           ..
+0002				L$2:
+0002  00 00                                           ..
+0004				L$3:
+0004  00 00                                           ..
+0006				L$4:
+0006  00 00                                           ..
+0008				L$5:
+0008  00 00                                           ..
+000A				L$6:
+000A  00 00                                           ..
+000C				L$7:
+000C  00 00                                           ..
+000E				L$8:
+000E  00                                              .
+000F				L$9:
+000F  00                                              .
+0010				L$10:
+0010  59 65 61 72 20 28 31 39 30 30 2D 32 30 39 39 29 Year (1900-2099)
+0020  3A 20 24                                        : $
+0023				L$11:
+0023  4D 6F 6E 74 68 20 28 31 2D 31 32 29 3A 20 24    Month (1-12): $
+0032				L$12:
+0032  49 6E 76 61 6C 69 64 20 69 6E 70 75 74 3A 20 65 Invalid input: e
+0042  6E 74 65 72 20 79 65 61 72 20 31 39 30 30 2E 2E nter year 1900..
+0052  32 30 39 39 2E 0D 0A 24                         2099...$
+005A				L$13:
+005A  49 6E 76 61 6C 69 64 20 69 6E 70 75 74 3A 20 65 Invalid input: e
+006A  6E 74 65 72 20 6D 6F 6E 74 68 20 31 2E 2E 31 32 nter month 1..12
+007A  2E 0D 0A 24                                     ...$
+007E				L$14:
+007E  53 75 20 4D 6F 20 54 75 20 57 65 20 54 68 20 46 Su Mo Tu We Th F
+008E  72 20 53 61 0D 0A 24                            r Sa..$
+0095				L$15:
+0095  1F 1C 1F 1E 1F 1E 1F 1F 1E 1F 1E 1F             ............
+00A1				L$16:
+00A1  00 03 02 05 00 03 05 01 04 06 02 04             ............
+00AD				L$17:
+00AD  C5 00                                           DW	offset L$18
+00AF  CD 00                                           DW	offset L$19
+00B1  D6 00                                           DW	offset L$20
+00B3  DC 00                                           DW	offset L$21
+00B5  E2 00                                           DW	offset L$22
+00B7  E6 00                                           DW	offset L$23
+00B9  EB 00                                           DW	offset L$24
+00BB  F0 00                                           DW	offset L$25
+00BD  F7 00                                           DW	offset L$26
+00BF  01 01                                           DW	offset L$27
+00C1  09 01                                           DW	offset L$28
+00C3  12 01                                           DW	offset L$29
+00C5				L$18:
+00C5  4A 61 6E 75 61 72 79 24                         January$
+00CD				L$19:
+00CD  46 65 62 72 75 61 72 79 24                      February$
+00D6				L$20:
+00D6  4D 61 72 63 68 24                               March$
+00DC				L$21:
+00DC  41 70 72 69 6C 24                               April$
+00E2				L$22:
+00E2  4D 61 79 24                                     May$
+00E6				L$23:
+00E6  4A 75 6E 65 24                                  June$
+00EB				L$24:
+00EB  4A 75 6C 79 24                                  July$
+00F0				L$25:
+00F0  41 75 67 75 73 74 24                            August$
+00F7				L$26:
+00F7  53 65 70 74 65 6D 62 65 72 24                   September$
+0101				L$27:
+0101  4F 63 74 6F 62 65 72 24                         October$
+0109				L$28:
+0109  4E 6F 76 65 6D 62 65 72 24                      November$
+0112				L$29:
+0112  44 65 63 65 6D 62 65 72 24                      December$
+
+Segment: MAINCODE PARA USE16 000001BB bytes
+0000  EA 00 00 00 00			jmp		CALCFRAME:L$54
+0005				L$30:
+0005  E8 D3 00				call		read_year_month
+0008  A1 00 00				mov		ax,L$1
+000B  9A 0A 00 00 00			call		CALCFRAME:compute_calendar
+0010  E8 34 01				call		render_calendar
+0013  B8 00 4C				mov		ax,0x4c00
+0016  CD 21				int		0x21
+0018				print_uint:
+0018  50				push		ax
+0019  53				push		bx
+001A  51				push		cx
+001B  52				push		dx
+001C  33 C9				xor		cx,cx
+001E  BB 0A 00				mov		bx,0x000a
+0021				L$31:
+0021  33 D2				xor		dx,dx
+0023  F7 F3				div		bx
+0025  52				push		dx
+0026  41				inc		cx
+0027  0B C0				or		ax,ax
+0029  75 F6				jne		L$31
+002B				L$32:
+002B  5A				pop		dx
+002C  80 C2 30				add		dl,0x30
+002F  E8 07 00				call		put_char
+0032  E2 F7				loop		L$32
+0034  5A				pop		dx
+0035  59				pop		cx
+0036  5B				pop		bx
+0037  58				pop		ax
+0038  C3				ret
+0039				put_char:
+0039  50				push		ax
+003A  52				push		dx
+003B  B4 02				mov		ah,0x02
+003D  CD 21				int		0x21
+003F  5A				pop		dx
+0040  58				pop		ax
+0041  C3				ret
+0042				print_string:
+0042  50				push		ax
+0043  B4 09				mov		ah,0x09
+0045  CD 21				int		0x21
+0047  58				pop		ax
+0048  C3				ret
+0049				new_line:
+0049  9C				pushf
+004A  52				push		dx
+004B  B2 0D				mov		dl,0x0d
+004D  E8 E9 FF				call		put_char
+0050  B2 0A				mov		dl,0x0a
+0052  E8 E4 FF				call		put_char
+0055  5A				pop		dx
+0056  9D				popf
+0057  C3				ret
+0058				read_number:
+0058  53				push		bx
+0059  51				push		cx
+005A  52				push		dx
+005B  56				push		si
+005C  57				push		di
+005D  33 F6				xor		si,si
+005F  33 FF				xor		di,di
+0061  33 C9				xor		cx,cx
+0063				L$33:
+0063  51				push		cx
+0064  33 DB				xor		bx,bx
+0066  BA 0E 00				mov		dx,offset L$8
+0069  B9 01 00				mov		cx,0x0001
+006C  B4 3F				mov		ah,0x3f
+006E  CD 21				int		0x21
+0070  59				pop		cx
+0071  72 04				jb		L$34
+0073  0B C0				or		ax,ax
+0075  75 05				jne		L$35
+0077				L$34:
+0077  B8 00 4C				mov		ax,0x4c00
+007A  CD 21				int		0x21
+007C				L$35:
+007C  A0 0E 00				mov		al,L$8
+007F  80 3E 0F 00 00			cmp		byte ptr L$9,0x00
+0084  74 09				je		L$36
+0086  C6 06 0F 00 00			mov		byte ptr L$9,0x00
+008B  3C 0A				cmp		al,0x0a
+008D  74 D4				je		L$33
+008F				L$36:
+008F  3C 0D				cmp		al,0x0d
+0091  75 07				jne		L$37
+0093  C6 06 0F 00 01			mov		byte ptr L$9,0x01
+0098  EB 2D				jmp		L$39
+009A				L$37:
+009A  3C 0A				cmp		al,0x0a
+009C  74 29				je		L$39
+009E  41				inc		cx
+009F  83 F9 04				cmp		cx,0x0004
+00A2  77 1B				ja		L$38
+00A4  3C 30				cmp		al,0x30
+00A6  72 17				jb		L$38
+00A8  3C 39				cmp		al,0x39
+00AA  77 13				ja		L$38
+00AC  2C 30				sub		al,0x30
+00AE  32 E4				xor		ah,ah
+00B0  8B D8				mov		bx,ax
+00B2  8B C6				mov		ax,si
+00B4  BA 0A 00				mov		dx,0x000a
+00B7  F7 E2				mul		dx
+00B9  03 C3				add		ax,bx
+00BB  8B F0				mov		si,ax
+00BD  EB A4				jmp		L$33
+00BF				L$38:
+00BF  BF 01 00				mov		di,0x0001
+00C2  B9 05 00				mov		cx,0x0005
+00C5  EB 9C				jmp		L$33
+00C7				L$39:
+00C7  0B C9				or		cx,cx
+00C9  74 09				je		L$40
+00CB  0B FF				or		di,di
+00CD  75 05				jne		L$40
+00CF  8B C6				mov		ax,si
+00D1  F8				clc
+00D2  EB 01				jmp		L$41
+00D4				L$40:
+00D4  F9				stc
+00D5				L$41:
+00D5  5F				pop		di
+00D6  5E				pop		si
+00D7  5A				pop		dx
+00D8  59				pop		cx
+00D9  5B				pop		bx
+00DA  C3				ret
+00DB				read_year_month:
+00DB  BA 10 00				mov		dx,offset L$10
+00DE  E8 61 FF				call		print_string
+00E1  E8 74 FF				call		read_number
+00E4  E8 62 FF				call		new_line
+00E7  73 03				jae		L$42
+00E9  E9 0F 00				jmp		L$43
+00EC				L$42:
+00EC  3D 6C 07				cmp		ax,0x076c
+00EF  72 0A				jb		L$43
+00F1  3D 33 08				cmp		ax,0x0833
+00F4  77 05				ja		L$43
+00F6  A3 00 00				mov		L$1,ax
+00F9  EB 09				jmp		L$44
+00FB				L$43:
+00FB  BA 32 00				mov		dx,offset L$12
+00FE  E8 41 FF				call		print_string
+0101  E9 D7 FF				jmp		read_year_month
+0104				L$44:
+0104  BA 23 00				mov		dx,offset L$11
+0107  E8 38 FF				call		print_string
+010A  E8 4B FF				call		read_number
+010D  E8 39 FF				call		new_line
+0110  73 03				jae		L$45
+0112  E9 0E 00				jmp		L$46
+0115				L$45:
+0115  83 F8 01				cmp		ax,0x0001
+0118  72 09				jb		L$46
+011A  83 F8 0C				cmp		ax,0x000c
+011D  77 04				ja		L$46
+011F  A3 02 00				mov		L$2,ax
+0122  C3				ret
+0123				L$46:
+0123  BA 5A 00				mov		dx,offset L$13
+0126  E8 19 FF				call		print_string
+0129  E9 D8 FF				jmp		L$44
+012C				print_day:
+012C  55				push		bp
+012D  8B EC				mov		bp,sp
+012F  50				push		ax
+0130  52				push		dx
+0131  8B 46 04				mov		ax,0x4[bp]
+0134  83 F8 0A				cmp		ax,0x000a
+0137  73 05				jae		L$47
+0139  B2 20				mov		dl,0x20
+013B  E8 FB FE				call		put_char
+013E				L$47:
+013E  E8 D7 FE				call		print_uint
+0141  5A				pop		dx
+0142  58				pop		ax
+0143  5D				pop		bp
+0144  C2 02 00				ret		0x0002
+0147				render_calendar:
+0147  A1 00 00				mov		ax,L$1
+014A  E8 CB FE				call		print_uint
+014D  B2 20				mov		dl,0x20
+014F  E8 E7 FE				call		put_char
+0152  8B 1E 02 00			mov		bx,L$2
+0156  4B				dec		bx
+0157  D1 E3				shl		bx,0x01
+0159  8B 97 AD 00			mov		dx,L$17[bx]
+015D  E8 E2 FE				call		print_string
+0160  E8 E6 FE				call		new_line
+0163  BA 7E 00				mov		dx,offset L$14
+0166  E8 D9 FE				call		print_string
+0169  8B 0E 04 00			mov		cx,L$3
+016D  89 0E 0C 00			mov		L$7,cx
+0171  E3 0D				jcxz		L$49
+0173				L$48:
+0173  B2 20				mov		dl,0x20
+0175  E8 C1 FE				call		put_char
+0178  E8 BE FE				call		put_char
+017B  E8 BB FE				call		put_char
+017E  E2 F3				loop		L$48
+0180				L$49:
+0180  C7 06 0A 00 01 00			mov		word ptr L$6,0x0001
+0186				L$50:
+0186  FF 36 0A 00			push		word ptr L$6
+018A  E8 9F FF				call		print_day
+018D  FF 06 0C 00			inc		word ptr L$7
+0191  A1 0A 00				mov		ax,L$6
+0194  3B 06 06 00			cmp		ax,L$4
+0198  74 1D				je		L$53
+019A  83 3E 0C 00 07			cmp		word ptr L$7,0x0007
+019F  75 0B				jne		L$51
+01A1  E8 A5 FE				call		new_line
+01A4  C7 06 0C 00 00 00			mov		word ptr L$7,0x0000
+01AA  EB 05				jmp		L$52
+01AC				L$51:
+01AC  B2 20				mov		dl,0x20
+01AE  E8 88 FE				call		put_char
+01B1				L$52:
+01B1  FF 06 0A 00			inc		word ptr L$6
+01B5  EB CF				jmp		L$50
+01B7				L$53:
+01B7  E8 8F FE				call		new_line
+01BA  C3				ret
+
+Routine Size: 443 bytes,    Routine Base: MAINCODE + 0000
+
+No disassembly errors
+
+Segment: CALCCODE PARA USE16 0000009A bytes
+0000				L$54:
+0000  B8 00 00				mov		ax,DATASEG
+0003  8E D8				mov		ds,ax
+0005  EA 05 00 00 00			jmp		MAINFRAME:L$30
+000A				compute_calendar:
+000A  53				push		bx
+000B  52				push		dx
+000C  56				push		si
+000D  57				push		di
+000E  55				push		bp
+000F  8B E8				mov		bp,ax
+0011  C7 06 08 00 00 00			mov		word ptr L$5,0x0000
+0017  33 D2				xor		dx,dx
+0019  BB 90 01				mov		bx,0x0190
+001C  F7 F3				div		bx
+001E  0B D2				or		dx,dx
+0020  74 14				je		L$55
+0022  8B C5				mov		ax,bp
+0024  33 D2				xor		dx,dx
+0026  BB 64 00				mov		bx,0x0064
+0029  F7 F3				div		bx
+002B  0B D2				or		dx,dx
+002D  74 0D				je		L$56
+002F  8B C5				mov		ax,bp
+0031  83 E0 03				and		ax,0x0003
+0034  75 06				jne		L$56
+0036				L$55:
+0036  C7 06 08 00 01 00			mov		word ptr L$5,0x0001
+003C				L$56:
+003C  8B 36 02 00			mov		si,L$2
+0040  4E				dec		si
+0041  33 C9				xor		cx,cx
+0043  8A 8C 95 00			mov		cl,L$15[si]
+0047  83 FE 01				cmp		si,0x0001
+004A  75 04				jne		L$57
+004C  03 0E 08 00			add		cx,L$5
+0050				L$57:
+0050  89 0E 06 00			mov		L$4,cx
+0054  83 3E 02 00 03			cmp		word ptr L$2,0x0003
+0059  73 01				jae		L$58
+005B  4D				dec		bp
+005C				L$58:
+005C  8B FD				mov		di,bp
+005E  8B C5				mov		ax,bp
+0060  33 D2				xor		dx,dx
+0062  BB 04 00				mov		bx,0x0004
+0065  F7 F3				div		bx
+0067  03 F8				add		di,ax
+0069  8B C5				mov		ax,bp
+006B  33 D2				xor		dx,dx
+006D  BB 64 00				mov		bx,0x0064
+0070  F7 F3				div		bx
+0072  2B F8				sub		di,ax
+0074  8B C5				mov		ax,bp
+0076  33 D2				xor		dx,dx
+0078  BB 90 01				mov		bx,0x0190
+007B  F7 F3				div		bx
+007D  03 F8				add		di,ax
+007F  33 C0				xor		ax,ax
+0081  8A 84 A1 00			mov		al,L$16[si]
+0085  03 C7				add		ax,di
+0087  40				inc		ax
+0088  33 D2				xor		dx,dx
+008A  BB 07 00				mov		bx,0x0007
+008D  F7 F3				div		bx
+008F  8B C2				mov		ax,dx
+0091  A3 04 00				mov		L$3,ax
+0094  5D				pop		bp
+0095  5F				pop		di
+0096  5E				pop		si
+0097  5A				pop		dx
+0098  5B				pop		bx
+0099  CB				retf
+
+Routine Size: 154 bytes,    Routine Base: CALCCODE + 0000
+
+No disassembly errors
+

@@ -1,0 +1,92 @@
+[
+  {
+    "program": "calendar",
+    "input": "year:1899",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar",
+    "input": "year:2100",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar",
+    "input": "year:",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar",
+    "input": "year:abc",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar",
+    "input": "year:99999999999999999999",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar",
+    "input": "month:0",
+    "output": "Year (1900-2099): \r\nMonth (1-12): \r\nInvalid input: enter month 1..12.\r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar",
+    "input": "month:13",
+    "output": "Year (1900-2099): \r\nMonth (1-12): \r\nInvalid input: enter month 1..12.\r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar",
+    "input": "month:abc",
+    "output": "Year (1900-2099): \r\nMonth (1-12): \r\nInvalid input: enter month 1..12.\r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar",
+    "input": "month:",
+    "output": "Year (1900-2099): \r\nMonth (1-12): \r\nInvalid input: enter month 1..12.\r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "year:1899",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "year:2100",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "year:",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "year:abc",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "year:99999999999999999999",
+    "output": "Year (1900-2099): \r\nInvalid input: enter year 1900..2099.\r\nYear (1900-2099): \r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "month:0",
+    "output": "Year (1900-2099): \r\nMonth (1-12): \r\nInvalid input: enter month 1..12.\r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "month:13",
+    "output": "Year (1900-2099): \r\nMonth (1-12): \r\nInvalid input: enter month 1..12.\r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "month:abc",
+    "output": "Year (1900-2099): \r\nMonth (1-12): \r\nInvalid input: enter month 1..12.\r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  },
+  {
+    "program": "calendar_c",
+    "input": "month:",
+    "output": "Year (1900-2099): \r\nMonth (1-12): \r\nInvalid input: enter month 1..12.\r\nMonth (1-12): \r\n2026 November\r\nSu Mo Tu We Th Fr Sa\r\n 1  2  3  4  5  6  7\r\n 8  9 10 11 12 13 14\r\n15 16 17 18 19 20 21\r\n22 23 24 25 26 27 28\r\n29 30\r\n"
+  }
+]

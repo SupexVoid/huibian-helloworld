@@ -1,0 +1,270 @@
+Open Watcom Linker Version 2.0 beta Oct 23 2026 05:36:00 (64-bit)
+Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+Portions Copyright (c) 1985-2002 Sybase, Inc. All Rights Reserved.
+Created on:       26/11/27 18:47:02
+Executable Image: ../bin/calendar_c.exe
+creating a DOS executable
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+DGROUP                          0241:0000            000014a0
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+BEGTEXT                CODE           AUTO           0000:0000       00000007
+_TEXT                  CODE           AUTO           0000:0010       000023f4
+FAR_DATA               FAR_DATA       AUTO           0240:0004       00000000
+_NULL                  BEGDATA        DGROUP         0241:0000       00000020
+_AFTERNULL             BEGDATA        DGROUP         0243:0000       00000002
+CONST                  DATA           DGROUP         0243:0002       0000013c
+CONST2                 DATA           DGROUP         0256:000e       00000055
+_DATA                  DATA           DGROUP         025c:0004       000001b6
+XIB                    DATA           DGROUP         0277:000a       00000000
+XI                     DATA           DGROUP         0277:000a       00000012
+XIE                    DATA           DGROUP         0278:000c       00000000
+YIB                    DATA           DGROUP         0278:000c       00000000
+YI                     DATA           DGROUP         0278:000c       00000006
+YIE                    DATA           DGROUP         0279:0002       00000000
+DATA                   DATA           DGROUP         0279:0002       00000000
+_BSS                   BSS            DGROUP         0279:0002       00000111
+STACK                  STACK          DGROUP         028b:0000       00001000
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+Module: ..\.build\calendar_c.obj(..\.build\calendar_c.obj)
+0000:0225      main_
+Module: $WATCOM\lib286\dos\clibs.lib(stk)
+0000:0375      __STK
+0000:038c*     __STKOVERFLOW_
+Module: $WATCOM\lib286\dos\clibs.lib(iob.c)
+0241:01ce      ___iob
+0241:0382      ___OpenStreams
+0241:0384      ___ClosedStreams
+Module: $WATCOM\lib286\dos\clibs.lib(fgetc.c)
+0000:03a7+     __fill_buffer_
+0000:045c      fgetc_
+Module: $WATCOM\lib286\dos\clibs.lib(exit.c)
+0000:04db+     __null_int23_exit_
+0000:04dc      exit_
+0000:04f8*     _exit_
+0241:02e6+     ___int23_exit
+0241:02e8+     ___FPE_handler_exit
+Module: $WATCOM\lib286\dos\clibs.lib(printf.c)
+0000:0507      printf_
+Module: $WATCOM\lib286\dos\clibs.lib(cstart)
+0000:0003*     ___begtext
+0241:0000*     __nullarea
+0000:051c      _cstart_
+0000:06c6      __exit_
+0000:06e3      __do_exit_with_msg_
+0000:07a9      __GETDS
+Module: $WATCOM\lib286\dos\clibs.lib(cmodel)
+0000:07b4      _small_code_
+0000:07b4*     CodeModelMismatch
+Module: $WATCOM\lib286\dos\clibs.lib(xmsg.c)
+0000:07b4*     __exit_with_msg_
+0000:07b7      __fatal_runtime_error_
+Module: $WATCOM\lib286\dos\clibs.lib(crwdata)
+0241:02ea      __curbrk
+0241:02f2      __STACKLOW
+0241:02f4      __STACKTOP
+0241:02f6      __cbyte
+0241:02f8      __child
+0241:02fa      __no87
+0241:0307      ___FPE_handler
+0241:02ec      __psp
+0241:02fb      __get_ovl_stack
+0241:02ff      __restore_ovl_stack
+0241:0303      __close_ovl_file
+0241:030b      __LpCmdLine
+0241:030f      __LpPgmName
+0241:02ee      __osmajor
+0241:02ef      __osminor
+0241:02f0      __osmode
+0241:02f1      __HShift
+Module: $WATCOM\lib286\dos\clibs.lib(initfile.c)
+0000:07ce      __InitFiles_
+Module: $WATCOM\lib286\dos\clibs.lib(ioexit.c)
+0000:08a6*     fcloseall_
+0000:08ab      __full_io_exit_
+Module: $WATCOM\lib286\dos\clibs.lib(flushall.c)
+0000:08b3      __flushall_
+0000:08e4*     flushall_
+Module: $WATCOM\lib286\dos\clibs.lib(gtche.c)
+0000:08e9      getche_
+Module: $WATCOM\lib286\dos\clibs.lib(ioalloc.c)
+0000:08fe      __ioalloc_
+Module: $WATCOM\lib286\dos\clibs.lib(qread.c)
+0000:096a      __qread_
+Module: $WATCOM\lib286\dos\clibs.lib(errno.c)
+0000:0980*     __get_errno_ptr_
+0241:0386      _errno
+Module: $WATCOM\lib286\dos\clibs.lib(initrtns.c)
+0000:09b6      __InitRtns
+0000:0a0d      __FiniRtns
+Module: $WATCOM\lib286\dos\clibs.lib(fprtf.c)
+0000:0a7c      __fprtf_
+Module: $WATCOM\lib286\dos\clibs.lib(cmain086.c)
+0000:0b13      __CMain
+Module: $WATCOM\lib286\dos\clibs.lib(uselfn.c)
+0241:0314      ___uselfn
+Module: $WATCOM\lib286\dos\clibs.lib(dosseg)
+0000:0b22      __DOSseg__
+Module: $WATCOM\lib286\dos\clibs.lib(enterdb.c)
+0000:0b23      __EnterWVIDEO_
+0241:0316+     __WD_Present
+Module: $WATCOM\lib286\dos\clibs.lib(nmalloc.c)
+0000:0b3f      _nmalloc_
+0000:0b3f      malloc_
+0241:0318      ___nheapbeg
+0241:031a      ___MiniHeapRover
+0241:031c      ___LargestSizeB4MiniHeapRover
+Module: $WATCOM\lib286\dos\clibs.lib(fclose.c)
+0000:0bf8+     __doclose_
+0000:0c86      __shutdown_stream_
+0000:0c97*     fclose_
+0241:0388+     ___RmTmpFileFn
+Module: $WATCOM\lib286\dos\clibs.lib(freefp.c)
+0000:0cb9      __freefp_
+0000:0cdd      __purgefp_
+Module: $WATCOM\lib286\dos\clibs.lib(flush.c)
+0000:0cf4      __flush_
+0000:0cf4*     __clib_flush_
+Module: $WATCOM\lib286\dos\clibs.lib(chktty.c)
+0000:0ddd      __chktty_
+Module: $WATCOM\lib286\dos\clibs.lib(dosret.c)
+0000:0e02      __set_errno_dos_
+0000:0e51*     __set_errno_dos_reterr_
+Module: $WATCOM\lib286\dos\clibs.lib(sgdef086)
+0241:036a      __Start_XI
+0241:037c      __End_XI
+0241:037c      __Start_YI
+0241:0382      __End_YI
+Module: $WATCOM\lib286\dos\clibs.lib(fputc.c)
+0000:0e5c      fputc_
+Module: $WATCOM\lib286\dos\clibs.lib(prtf.c)
+0000:181d      __prtf_
+Module: $WATCOM\lib286\dos\clibs.lib(___argc.c)
+0241:038a      ____Argc
+0241:038c      ____Argv
+Module: $WATCOM\lib286\dos\clibs.lib(mem.c)
+0000:1a30      __MemAllocator
+0000:1af8      __MemFree
+Module: $WATCOM\lib286\dos\clibs.lib(nmemneed.c)
+0000:1c72      __nmemneed_
+Module: $WATCOM\lib286\dos\clibs.lib(grownear.c)
+0000:1cdb+     __LastFree_
+0000:1d42      __ExpandDGROUP_
+Module: $WATCOM\lib286\dos\clibs.lib(__lseek.c)
+0000:1e15      __lseek_
+Module: $WATCOM\lib286\dos\clibs.lib(_clse.c)
+0000:1e53      __close_
+Module: $WATCOM\lib286\dos\clibs.lib(nfree.c)
+0000:1e7c      _nfree_
+0000:1e7c      free_
+0241:038e+     ___MiniHeapFreeRover
+Module: $WATCOM\lib286\dos\clibs.lib(qwrit.c)
+0000:1f3f      __qwrite_
+Module: $WATCOM\lib286\dos\clibs.lib(fsync.c)
+0000:1f95      fsync_
+Module: $WATCOM\lib286\dos\clibs.lib(isatt.c)
+0000:1f98      isatty_
+Module: $WATCOM\lib286\dos\clibs.lib(doserrno.c)
+0000:1fbe*     __get_doserrno_ptr_
+0241:0390      __doserrno
+Module: $WATCOM\lib286\dos\clibs.lib(wctomb.c)
+0000:1fc2      wctomb_
+Module: $WATCOM\lib286\dos\clibs.lib(itoa.c)
+0000:1fdf+     utoa_
+0000:2024      itoa_
+Module: $WATCOM\lib286\dos\clibs.lib(strlen.c)
+0000:203f      strlen_
+Module: $WATCOM\lib286\dos\clibs.lib(i4m)
+0000:2056*     __I4M
+0000:2056      __U4M
+Module: $WATCOM\lib286\dos\clibs.lib(noefgfmt.c)
+0241:0332      ___EFG_printf
+0241:0334*     ___EFG_scanf
+Module: $WATCOM\lib286\dos\clibs.lib(lltoa.c)
+0000:207b      ulltoa_
+0000:213f*     lltoa_
+Module: $WATCOM\lib286\dos\clibs.lib(strupr.c)
+0000:2192      _strupr_
+Module: $WATCOM\lib286\dos\clibs.lib(ltoa.c)
+0000:21b2      ultoa_
+0000:2205*     ltoa_
+Module: $WATCOM\lib286\dos\clibs.lib(mbislead.c)
+0000:2225      _ismbblead_
+0241:0392      ___MBCSIsTable
+Module: $WATCOM\lib286\dos\clibs.lib(amblksiz.c)
+0241:0336      __amblksiz
+Module: $WATCOM\lib286\dos\clibs.lib(heapen.c)
+0000:223a*     _heapenable_
+0241:0338      ___heap_enabled
+Module: $WATCOM\lib286\dos\clibs.lib(sbrk.c)
+0000:2246      __brk_
+0000:2297*     sbrk_
+Module: $WATCOM\lib286\dos\clibs.lib(iomode.c)
+0000:229d      __GetIOMode_
+0000:22b4      __SetIOMode_
+0241:033a+     ___NFiles
+0241:033c+     ___init_mode
+0241:0364+     ___io_mode
+Module: $WATCOM\lib286\dos\clibs.lib(filedos.c)
+0000:22c9*     _dos_close_
+0000:22d5      _dos_commit_
+Module: $WATCOM\lib286\dos\clibs.lib(alphabet.c)
+0241:018e      ___Alphabet
+Module: $WATCOM\lib286\dos\clibs.lib(mbinit.c)
+0000:2335      __mbinit_
+0241:0366+     ___MBCodePage
+Module: $WATCOM\lib286\dos\clibs.lib(doserror)
+0000:239a      __doserror_
+0000:23a6*     __doserror1_
+Module: $WATCOM\lib286\dos\clibs.lib(mbisdbcs.c)
+0241:0368      ___IsDBCS
+Module: $WATCOM\lib286\dos\clibs.lib(memset.c)
+0000:23b0      memset_
+Module: $WATCOM\lib286\dos\clibs.lib(getltdos.c)
+0000:23cb      dos_get_dbcs_lead_table_
+Module: $WATCOM\lib286\dos\clibs.lib(getcpdos.c)
+0000:23f4      dos_get_code_page_
+
+
+                        +--------------------+
+                        |   Libraries Used   |
+                        +--------------------+
+
+$WATCOM\lib286\dos\clibs.lib
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  1000 (4096.)
+Memory size:  38b0 (14512.)
+Entry point address: 0000:051c
+Link time: 00:00.02

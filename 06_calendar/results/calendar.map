@@ -1,0 +1,53 @@
+Open Watcom Linker Version 2.0 beta Oct 23 2026 05:36:00 (64-bit)
+Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+Portions Copyright (c) 1985-2002 Sybase, Inc. All Rights Reserved.
+Created on:       26/11/27 18:47:02
+Executable Image: ../bin/calendar.exe
+creating a DOS executable
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+MAINFRAME                       0112:0000            000001bb
+CALCFRAME                       012e:0000            0000009a
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+STACKSEG               STACK          AUTO           0000:0000       00001000
+DATASEG                DATA           AUTO           0000:1000       0000011b
+MAINCODE               CODE           MAINFRAME      0112:0000       000001bb
+CALCCODE               CODE           CALCFRAME      012e:0000       0000009a
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  1000 (4096.)
+Memory size:  137a (4986.)
+Entry point address: 0112:0000
+Link time: 00:00.01

@@ -1,0 +1,13 @@
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\calendar.obj calendar.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/calendar.disasm.txt ..\.build\calendar.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=4096 option map=../results/calendar.map name ../bin/calendar.exe option nofarcalls file ..\.build\calendar.obj
+
+$ $WATCOM\binnt64\wcc.exe -q -0 -ms -od -d2 -bt=dos -fo=..\.build\calendar_c.obj calendar.c
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/calendar_c.disasm.txt ..\.build\calendar_c.obj
+
+$ $WATCOM\binnt64\wdis.exe -a -l=../results/calendar_c.generated.asm ..\.build\calendar_c.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=4096 option map=../results/calendar_c.map name ../bin/calendar_c.exe file ..\.build\calendar_c.obj

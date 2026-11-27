@@ -1,0 +1,42 @@
+{
+  "actual_dos_runs": 26,
+  "boundary_months": [
+    [
+      1900,
+      2
+    ],
+    [
+      2000,
+      2
+    ],
+    [
+      2099,
+      2
+    ],
+    [
+      2026,
+      11
+    ],
+    [
+      1900,
+      1
+    ],
+    [
+      2099,
+      12
+    ],
+    [
+      2026,
+      8
+    ]
+  ],
+  "invalid_cases": [
+    "year",
+    "month",
+    "long",
+    "empty",
+    "letters",
+    "negative"
+  ],
+  "failures": []
+}
