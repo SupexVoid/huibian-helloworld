@@ -1,0 +1,16 @@
+{
+  "programs": [
+    {
+      "name": "fib",
+      "sources": [
+        "fib.asm"
+      ]
+    },
+    {
+      "name": "fib_c",
+      "sources": [
+        "fib.c"
+      ]
+    }
+  ]
+}
