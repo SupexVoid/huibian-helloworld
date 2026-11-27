@@ -1,0 +1,21 @@
+{
+  "programs": [
+    {
+      "name": "calmod",
+      "sources": [
+        "main.asm",
+        "data.asm",
+        "datecalc.asm",
+        "dateio.asm"
+      ]
+    },
+    {
+      "name": "calltest",
+      "sources": [
+        "trace_main.asm",
+        "trace_same.asm",
+        "trace_far.asm"
+      ]
+    }
+  ]
+}

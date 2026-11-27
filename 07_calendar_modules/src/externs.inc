@@ -1,0 +1,32 @@
+.8086
+DATASEG segment para public 'DATA'
+extrn input_year:word
+extrn input_month:word
+extrn first_weekday:word
+extrn month_days:word
+extrn leap_year:word
+extrn render_day:word
+extrn render_column:word
+extrn input_byte:byte
+extrn skip_lf:byte
+extrn prompt_year:byte
+extrn prompt_month:byte
+extrn error_year:byte
+extrn error_month:byte
+extrn week_header:byte
+extrn month_lengths:byte
+extrn weekday_offsets:byte
+extrn month_names:word
+extrn name_jan:byte
+extrn name_feb:byte
+extrn name_mar:byte
+extrn name_apr:byte
+extrn name_may:byte
+extrn name_jun:byte
+extrn name_jul:byte
+extrn name_aug:byte
+extrn name_sep:byte
+extrn name_oct:byte
+extrn name_nov:byte
+extrn name_dec:byte
+DATASEG ends
