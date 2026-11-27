@@ -1,0 +1,16 @@
+{
+  "programs": [
+    {
+      "name": "calendar",
+      "sources": [
+        "calendar.asm"
+      ]
+    },
+    {
+      "name": "calendar_c",
+      "sources": [
+        "calendar.c"
+      ]
+    }
+  ]
+}
