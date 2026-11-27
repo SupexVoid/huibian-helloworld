@@ -1,0 +1,14 @@
+{
+  "programs": [
+    {
+      "name": "salary",
+      "sources": [
+        "main.asm",
+        "data.asm",
+        "compute.asm",
+        "display.asm",
+        "numbers.asm"
+      ]
+    }
+  ]
+}
