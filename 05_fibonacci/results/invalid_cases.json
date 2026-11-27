@@ -1,0 +1,82 @@
+[
+  {
+    "program": "fib",
+    "input": "",
+    "output": "Enter n (1..100): \r\r\nInvalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): 10\r\r\nF(10) = 55\r\n"
+  },
+  {
+    "program": "fib_c",
+    "input": "",
+    "output": "Enter n (1..100): Invalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): F(10) = 55\r\n"
+  },
+  {
+    "program": "fib",
+    "input": "0",
+    "output": "Enter n (1..100): 0\r\r\nInvalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): 10\r\r\nF(10) = 55\r\n"
+  },
+  {
+    "program": "fib_c",
+    "input": "0",
+    "output": "Enter n (1..100): Invalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): F(10) = 55\r\n"
+  },
+  {
+    "program": "fib",
+    "input": "101",
+    "output": "Enter n (1..100): 101\r\r\nInvalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): 10\r\r\nF(10) = 55\r\n"
+  },
+  {
+    "program": "fib_c",
+    "input": "101",
+    "output": "Enter n (1..100): Invalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): F(10) = 55\r\n"
+  },
+  {
+    "program": "fib",
+    "input": "-1",
+    "output": "Enter n (1..100): -1\r\r\nInvalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): 10\r\r\nF(10) = 55\r\n"
+  },
+  {
+    "program": "fib_c",
+    "input": "-1",
+    "output": "Enter n (1..100): Invalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): F(10) = 55\r\n"
+  },
+  {
+    "program": "fib",
+    "input": "abc",
+    "output": "Enter n (1..100): abc\r\r\nInvalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): 10\r\r\nF(10) = 55\r\n"
+  },
+  {
+    "program": "fib_c",
+    "input": "abc",
+    "output": "Enter n (1..100): Invalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): F(10) = 55\r\n"
+  },
+  {
+    "program": "fib",
+    "input": "1a",
+    "output": "Enter n (1..100): 1a\r\r\nInvalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): 10\r\r\nF(10) = 55\r\n"
+  },
+  {
+    "program": "fib_c",
+    "input": "1a",
+    "output": "Enter n (1..100): Invalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): F(10) = 55\r\n"
+  },
+  {
+    "program": "fib",
+    "input": "99999999999999999999",
+    "output": "Enter n (1..100): 99999999999999999999\r\r\nInvalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): 10\r\r\nF(10) = 55\r\n"
+  },
+  {
+    "program": "fib_c",
+    "input": "99999999999999999999",
+    "output": "Enter n (1..100): Invalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): F(10) = 55\r\n"
+  },
+  {
+    "program": "fib",
+    "input": " 10",
+    "output": "Enter n (1..100):  10\r\r\nInvalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): 10\r\r\nF(10) = 55\r\n"
+  },
+  {
+    "program": "fib_c",
+    "input": " 10",
+    "output": "Enter n (1..100): Invalid input. Enter an integer from 1 to 100.\r\nEnter n (1..100): F(10) = 55\r\n"
+  }
+]

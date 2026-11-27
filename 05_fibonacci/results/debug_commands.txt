@@ -1,0 +1,42 @@
+r
+u 0 6d
+g 8
+d ss:0fc0 l40
+t
+d ss:0fc0 l40
+g 37
+d ss:0fc0 l40
+t
+d ss:0fc0 l40
+g 37
+d ss:0fc0 l40
+t
+d ss:0fc0 l40
+g 37
+d ss:0fc0 l40
+t
+d ss:0fc0 l40
+g 1a
+d ss:0fc0 l40
+g 6d
+d ss:0fc0 l40
+t
+d ss:0fc0 l40
+d ds:0e l18
+g 6d
+d ss:0fc0 l40
+t
+d ss:0fc0 l40
+d ds:0e l18
+g 6d
+d ss:0fc0 l40
+t
+d ss:0fc0 l40
+d ds:0e l18
+g 6d
+d ss:0fc0 l40
+t
+d ss:0fc0 l40
+d ds:0e l18
+r
+q

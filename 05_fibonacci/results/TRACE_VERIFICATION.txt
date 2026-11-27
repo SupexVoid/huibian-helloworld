@@ -1,0 +1,4 @@
+Actual DEBUG register states: 19/19 matched.
+Four CALL single steps: SP decreases by 2, correct return IP in active stack.
+Four RET single steps: SP increases by 2, IP returns to 003A or 000B.
+Deepest SP=0FC8; initial/final SP=1000; 56 bytes = 4 * 14.

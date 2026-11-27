@@ -1,0 +1,13 @@
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\fib.obj fib.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/fib.disasm.txt ..\.build\fib.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=4096 option map=../results/fib.map name ../bin/fib.exe option nofarcalls file ..\.build\fib.obj
+
+$ $WATCOM\binnt64\wcc.exe -q -0 -ms -od -d2 -bt=dos -fo=..\.build\fib_c.obj fib.c
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/fib_c.disasm.txt ..\.build\fib_c.obj
+
+$ $WATCOM\binnt64\wdis.exe -a -l=../results/fib_c.generated.asm ..\.build\fib_c.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=4096 option map=../results/fib_c.map name ../bin/fib_c.exe file ..\.build\fib_c.obj

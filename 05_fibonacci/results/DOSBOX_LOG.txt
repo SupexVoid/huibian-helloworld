@@ -1,0 +1,288 @@
+date       time         | 
+2026-11-27 18:42:39.248 | arguments: $DOSBOX --noprimaryconf --nolocalconf --set output=texture --set core=normal --set cpu_cycles=max $STAGE\\run.bat
+2026-11-27 18:42:39.249 | Current dir: $STAGE
+2026-11-27 18:42:39.249 | stderr verbosity: 0
+2026-11-27 18:42:39.249 | -----------------------------------
+2026-11-27 18:42:39.249 | dosbox-staging version 0.83.0 (7b400)
+2026-11-27 18:42:39.249 | ---
+2026-11-27 18:42:39.249 | Loguru version 2.1.0 initialised
+2026-11-27 18:42:39.255 | LOCALE: Using internal English language messages (detected from 'zh-Hans-CN, en-US; GUI: zh-CN')
+2026-11-27 18:42:39.255 | SDL: Version 2.32.10 initialised
+2026-11-27 18:42:39.255 | SDL: dummy video initialised
+2026-11-27 18:42:39.255 | VIDEO: Using the DOS video modes' refresh rate
+2026-11-27 18:42:39.255 | DOS: Setting hard disk disk speed to maximum
+2026-11-27 18:42:39.255 | DOS: Setting floppy disk speed to maximum
+2026-11-27 18:42:39.260 | MEMORY: Using 4096 DOS memory pages (16 MB) at address: 00000235B3F3E060
+2026-11-27 18:42:39.260 | CPU: Invalid 'cpu_cycles_protected' setting: '60000'; fixed values are not allowed if 'cpu_cycles' is 'max', using 'auto'
+2026-11-27 18:42:39.260 | CPU: Switched to max cycles. Try setting a fixed cycles value if you're getting audio drop-outs or the programs runs too fast.
+2026-11-27 18:42:39.260 | VIDEO: Initialised S3 Trio64 VESA 2.0 compatible with 4 MB of FP DRAM supporting 89 modes
+2026-11-27 18:42:39.263 | VOODOO: Initialized with 4 MB of RAM, 16 threads, and bilinear filtering
+2026-11-27 18:42:39.263 | CAPTURE: Image capturer started
+2026-11-27 18:42:39.264 | SDL: dummy audio initialised
+2026-11-27 18:42:39.264 | MIXER: Initialised stereo 48000 Hz audio with 1024 sample frame buffer
+2026-11-27 18:42:39.264 | MIXER: Reverb disabled
+2026-11-27 18:42:39.264 | MIXER: Master compressor enabled
+2026-11-27 18:42:39.264 | MPU-401: Running in intelligent mode on ports 330h and 331h
+2026-11-27 18:42:39.377 | MIDI: Opened device 'win32'
+2026-11-27 18:42:39.377 | OPL: Operating at 49716 Hz and downsampling to the output rate
+2026-11-27 18:42:39.377 | OPL: Noise gate enabled
+2026-11-27 18:42:39.377 | OPL: Running OPL3 on ports 220h and 388h
+2026-11-27 18:42:39.377 | OPL: Sound Blaster 16 OPL output filter enabled
+2026-11-27 18:42:39.377 | DMA: Initialised primary controller
+2026-11-27 18:42:39.377 | DMA: Initialised secondary controller
+2026-11-27 18:42:39.377 | SB: Operating at 22050 Hz and upsampling to the output rate
+2026-11-27 18:42:39.377 | SB16: Modern DAC output filter enabled
+2026-11-27 18:42:39.377 | SB16: Setting 'BLASTER' environment variable to 'A220 I7 D1 H5 T6'
+2026-11-27 18:42:39.377 | SB16: Running on port 220h, IRQ 7, DMA 1, and high DMA 5
+2026-11-27 18:42:39.377 | PCSPEAKER: Operating at 32000 Hz and upsampling to the output rate
+2026-11-27 18:42:39.377 | PCSPEAKER: Initialised impulse model
+2026-11-27 18:42:39.377 | PCSPEAKER: High-pass filter enabled (18 dB/oct at 120 Hz)
+2026-11-27 18:42:39.377 | PCSPEAKER: Low-pass filter enabled (18 dB/oct at 4300 Hz)
+2026-11-27 18:42:39.385 | LOCALE: Country detected from 'zh-CN'
+2026-11-27 18:42:39.385 | LOCALE: Loading native locale for country 86 - 'China'
+2026-11-27 18:42:39.385 | LOCALE: Using numeric/time/date format detected from host OS
+2026-11-27 18:42:39.385 | LOCALE: Keyboard layout and code page detected from '00000804;00000409'
+2026-11-27 18:42:39.385 | LOCALE: Loaded keyboard layout 'us' - 'US (standard, QWERTY/national)'
+2026-11-27 18:42:39.387 | CONFIG: Loaded auto-mounted drive config file '$DOSBOX_DIR\resources\drives\y.conf'
+2026-11-27 18:42:39.388 | DISPLAY: Using 758x569 window size in windowed mode on display-0
+2026-11-27 18:42:39.388 | SDL: Using 'software' SDL render driver
+2026-11-27 18:42:39.388 | VGA: Double scanning VGA video modes enabled
+2026-11-27 18:42:39.388 | VGA: Pixel doubling enabled
+2026-11-27 18:42:39.388 | RENDER: Auto-switched to P22 CRT color profile
+2026-11-27 18:42:39.388 | RENDER: Auto-switched to 7800K colour temperature
+2026-11-27 18:42:39.388 | MOUSE: Will be captured after the first left or right button click
+2026-11-27 18:42:39.388 | MOUSE: Middle button will capture/release the mouse (clicks not sent to the game/program)
+2026-11-27 18:42:39.388 | RENDER: Deinterlacing disabled
+2026-11-27 18:42:39.389 | RENDER: Dedithering disabled
+2026-11-27 18:42:39.550 | MAPPER: No joysticks found
+2026-11-27 18:42:39.550 | MAPPER: Loaded default key bindings
+2026-11-27 18:42:39.552 | MOUSE (DOS): Built-in driver is simulating a 2 buttons model
+2026-11-27 18:42:39.554 | SHELL: Redirect input from a1.in
+2026-11-27 18:42:39.556 | SHELL: Redirect input from a2.in
+2026-11-27 18:42:39.557 | SHELL: Redirect input from a3.in
+2026-11-27 18:42:39.558 | SHELL: Redirect input from a4.in
+2026-11-27 18:42:39.560 | SHELL: Redirect input from a5.in
+2026-11-27 18:42:39.561 | SHELL: Redirect input from a6.in
+2026-11-27 18:42:39.562 | SHELL: Redirect input from a7.in
+2026-11-27 18:42:39.563 | SHELL: Redirect input from a8.in
+2026-11-27 18:42:39.565 | SHELL: Redirect input from a9.in
+2026-11-27 18:42:39.566 | SHELL: Redirect input from a10.in
+2026-11-27 18:42:39.567 | SHELL: Redirect input from a11.in
+2026-11-27 18:42:39.568 | SHELL: Redirect input from a12.in
+2026-11-27 18:42:39.569 | SHELL: Redirect input from a13.in
+2026-11-27 18:42:39.570 | RENDER: Auto-switched to P22 CRT color profile
+2026-11-27 18:42:39.570 | RENDER: Auto-switched to 7800K colour temperature
+2026-11-27 18:42:39.571 | DISPLAY: VGA 720x400 16-colour text mode 03h at 70.087 Hz, scaled to 758x569 pixels with 1:1.35 (20:27) pixel aspect ratio
+2026-11-27 18:42:39.571 | DISPLAY: Presenting at DOS rate without vsync
+2026-11-27 18:42:39.571 | SHELL: Redirect input from a14.in
+2026-11-27 18:42:39.572 | SHELL: Redirect input from a15.in
+2026-11-27 18:42:39.574 | SHELL: Redirect input from a16.in
+2026-11-27 18:42:39.575 | SHELL: Redirect input from a17.in
+2026-11-27 18:42:39.576 | SHELL: Redirect input from a18.in
+2026-11-27 18:42:39.578 | SHELL: Redirect input from a19.in
+2026-11-27 18:42:39.579 | SHELL: Redirect input from a20.in
+2026-11-27 18:42:39.580 | SHELL: Redirect input from a21.in
+2026-11-27 18:42:39.581 | SHELL: Redirect input from a22.in
+2026-11-27 18:42:39.582 | SHELL: Redirect input from a23.in
+2026-11-27 18:42:39.584 | SHELL: Redirect input from a24.in
+2026-11-27 18:42:39.585 | SHELL: Redirect input from a25.in
+2026-11-27 18:42:39.586 | SHELL: Redirect input from a26.in
+2026-11-27 18:42:39.587 | SHELL: Redirect input from a27.in
+2026-11-27 18:42:39.589 | SHELL: Redirect input from a28.in
+2026-11-27 18:42:39.590 | SHELL: Redirect input from a29.in
+2026-11-27 18:42:39.591 | SHELL: Redirect input from a30.in
+2026-11-27 18:42:39.592 | SHELL: Redirect input from a31.in
+2026-11-27 18:42:39.594 | SHELL: Redirect input from a32.in
+2026-11-27 18:42:39.595 | SHELL: Redirect input from a33.in
+2026-11-27 18:42:39.597 | SHELL: Redirect input from a34.in
+2026-11-27 18:42:39.598 | SHELL: Redirect input from a35.in
+2026-11-27 18:42:39.600 | SHELL: Redirect input from a36.in
+2026-11-27 18:42:39.601 | SHELL: Redirect input from a37.in
+2026-11-27 18:42:39.603 | SHELL: Redirect input from a38.in
+2026-11-27 18:42:39.604 | SHELL: Redirect input from a39.in
+2026-11-27 18:42:39.608 | SHELL: Redirect input from a40.in
+2026-11-27 18:42:39.609 | SHELL: Redirect input from a41.in
+2026-11-27 18:42:39.610 | SHELL: Redirect input from a42.in
+2026-11-27 18:42:39.612 | SHELL: Redirect input from a43.in
+2026-11-27 18:42:39.613 | SHELL: Redirect input from a44.in
+2026-11-27 18:42:39.614 | SHELL: Redirect input from a45.in
+2026-11-27 18:42:39.617 | SHELL: Redirect input from a46.in
+2026-11-27 18:42:39.618 | SHELL: Redirect input from a47.in
+2026-11-27 18:42:39.620 | SHELL: Redirect input from a48.in
+2026-11-27 18:42:39.621 | SHELL: Redirect input from a49.in
+2026-11-27 18:42:39.623 | SHELL: Redirect input from a50.in
+2026-11-27 18:42:39.625 | SHELL: Redirect input from a51.in
+2026-11-27 18:42:39.627 | SHELL: Redirect input from a52.in
+2026-11-27 18:42:39.628 | SHELL: Redirect input from a53.in
+2026-11-27 18:42:39.629 | SHELL: Redirect input from a54.in
+2026-11-27 18:42:39.632 | SHELL: Redirect input from a55.in
+2026-11-27 18:42:39.636 | SHELL: Redirect input from a56.in
+2026-11-27 18:42:39.639 | SHELL: Redirect input from a57.in
+2026-11-27 18:42:39.641 | SHELL: Redirect input from a58.in
+2026-11-27 18:42:39.645 | SHELL: Redirect input from a59.in
+2026-11-27 18:42:39.649 | SHELL: Redirect input from a60.in
+2026-11-27 18:42:39.652 | SHELL: Redirect input from a61.in
+2026-11-27 18:42:39.656 | SHELL: Redirect input from a62.in
+2026-11-27 18:42:39.663 | SHELL: Redirect input from a63.in
+2026-11-27 18:42:39.664 | SHELL: Redirect input from a64.in
+2026-11-27 18:42:39.669 | SHELL: Redirect input from a65.in
+2026-11-27 18:42:39.672 | SHELL: Redirect input from a66.in
+2026-11-27 18:42:39.675 | SHELL: Redirect input from a67.in
+2026-11-27 18:42:39.680 | SHELL: Redirect input from a68.in
+2026-11-27 18:42:39.683 | SHELL: Redirect input from a69.in
+2026-11-27 18:42:39.688 | SHELL: Redirect input from a70.in
+2026-11-27 18:42:39.693 | SHELL: Redirect input from a71.in
+2026-11-27 18:42:39.698 | SHELL: Redirect input from a72.in
+2026-11-27 18:42:39.702 | SHELL: Redirect input from a73.in
+2026-11-27 18:42:39.703 | SHELL: Redirect input from a74.in
+2026-11-27 18:42:39.706 | SHELL: Redirect input from a75.in
+2026-11-27 18:42:39.707 | SHELL: Redirect input from a76.in
+2026-11-27 18:42:39.712 | SHELL: Redirect input from a77.in
+2026-11-27 18:42:39.714 | SHELL: Redirect input from a78.in
+2026-11-27 18:42:39.716 | SHELL: Redirect input from a79.in
+2026-11-27 18:42:39.719 | SHELL: Redirect input from a80.in
+2026-11-27 18:42:39.722 | SHELL: Redirect input from a81.in
+2026-11-27 18:42:39.725 | SHELL: Redirect input from a82.in
+2026-11-27 18:42:39.727 | SHELL: Redirect input from a83.in
+2026-11-27 18:42:39.730 | SHELL: Redirect input from a84.in
+2026-11-27 18:42:39.733 | SHELL: Redirect input from a85.in
+2026-11-27 18:42:39.736 | SHELL: Redirect input from a86.in
+2026-11-27 18:42:39.739 | SHELL: Redirect input from a87.in
+2026-11-27 18:42:39.743 | SHELL: Redirect input from a88.in
+2026-11-27 18:42:39.746 | SHELL: Redirect input from a89.in
+2026-11-27 18:42:39.749 | SHELL: Redirect input from a90.in
+2026-11-27 18:42:39.752 | SHELL: Redirect input from a91.in
+2026-11-27 18:42:39.755 | SHELL: Redirect input from a92.in
+2026-11-27 18:42:39.760 | SHELL: Redirect input from a93.in
+2026-11-27 18:42:39.763 | SHELL: Redirect input from a94.in
+2026-11-27 18:42:39.766 | SHELL: Redirect input from a95.in
+2026-11-27 18:42:39.769 | SHELL: Redirect input from a96.in
+2026-11-27 18:42:39.771 | SHELL: Redirect input from a97.in
+2026-11-27 18:42:39.776 | SHELL: Redirect input from a98.in
+2026-11-27 18:42:39.779 | SHELL: Redirect input from a99.in
+2026-11-27 18:42:39.782 | SHELL: Redirect input from a100.in
+2026-11-27 18:42:39.787 | SHELL: Redirect input from c1.in
+2026-11-27 18:42:39.790 | SHELL: Redirect input from c2.in
+2026-11-27 18:42:39.791 | SHELL: Redirect input from c3.in
+2026-11-27 18:42:39.794 | SHELL: Redirect input from c4.in
+2026-11-27 18:42:39.797 | SHELL: Redirect input from c5.in
+2026-11-27 18:42:39.800 | SHELL: Redirect input from c6.in
+2026-11-27 18:42:39.802 | SHELL: Redirect input from c7.in
+2026-11-27 18:42:39.804 | SHELL: Redirect input from c8.in
+2026-11-27 18:42:39.807 | SHELL: Redirect input from c9.in
+2026-11-27 18:42:39.808 | SHELL: Redirect input from c10.in
+2026-11-27 18:42:39.811 | SHELL: Redirect input from c11.in
+2026-11-27 18:42:39.814 | SHELL: Redirect input from c12.in
+2026-11-27 18:42:39.818 | SHELL: Redirect input from c13.in
+2026-11-27 18:42:39.819 | SHELL: Redirect input from c14.in
+2026-11-27 18:42:39.823 | SHELL: Redirect input from c15.in
+2026-11-27 18:42:39.824 | SHELL: Redirect input from c16.in
+2026-11-27 18:42:39.829 | SHELL: Redirect input from c17.in
+2026-11-27 18:42:39.833 | SHELL: Redirect input from c18.in
+2026-11-27 18:42:39.834 | SHELL: Redirect input from c19.in
+2026-11-27 18:42:39.839 | SHELL: Redirect input from c20.in
+2026-11-27 18:42:39.841 | SHELL: Redirect input from c21.in
+2026-11-27 18:42:39.844 | SHELL: Redirect input from c22.in
+2026-11-27 18:42:39.848 | SHELL: Redirect input from c23.in
+2026-11-27 18:42:39.851 | SHELL: Redirect input from c24.in
+2026-11-27 18:42:39.856 | SHELL: Redirect input from c25.in
+2026-11-27 18:42:39.859 | SHELL: Redirect input from c26.in
+2026-11-27 18:42:39.861 | SHELL: Redirect input from c27.in
+2026-11-27 18:42:39.866 | SHELL: Redirect input from c28.in
+2026-11-27 18:42:39.871 | SHELL: Redirect input from c29.in
+2026-11-27 18:42:39.874 | SHELL: Redirect input from c30.in
+2026-11-27 18:42:39.876 | SHELL: Redirect input from c31.in
+2026-11-27 18:42:39.882 | SHELL: Redirect input from c32.in
+2026-11-27 18:42:39.885 | SHELL: Redirect input from c33.in
+2026-11-27 18:42:39.890 | SHELL: Redirect input from c34.in
+2026-11-27 18:42:39.895 | SHELL: Redirect input from c35.in
+2026-11-27 18:42:39.898 | SHELL: Redirect input from c36.in
+2026-11-27 18:42:39.901 | SHELL: Redirect input from c37.in
+2026-11-27 18:42:39.904 | SHELL: Redirect input from c38.in
+2026-11-27 18:42:39.907 | SHELL: Redirect input from c39.in
+2026-11-27 18:42:39.910 | SHELL: Redirect input from c40.in
+2026-11-27 18:42:39.912 | SHELL: Redirect input from c41.in
+2026-11-27 18:42:39.915 | SHELL: Redirect input from c42.in
+2026-11-27 18:42:39.919 | SHELL: Redirect input from c43.in
+2026-11-27 18:42:39.920 | SHELL: Redirect input from c44.in
+2026-11-27 18:42:39.923 | SHELL: Redirect input from c45.in
+2026-11-27 18:42:39.928 | SHELL: Redirect input from c46.in
+2026-11-27 18:42:39.931 | SHELL: Redirect input from c47.in
+2026-11-27 18:42:39.933 | SHELL: Redirect input from c48.in
+2026-11-27 18:42:39.936 | SHELL: Redirect input from c49.in
+2026-11-27 18:42:39.939 | SHELL: Redirect input from c50.in
+2026-11-27 18:42:39.942 | SHELL: Redirect input from c51.in
+2026-11-27 18:42:39.946 | SHELL: Redirect input from c52.in
+2026-11-27 18:42:39.948 | SHELL: Redirect input from c53.in
+2026-11-27 18:42:39.951 | SHELL: Redirect input from c54.in
+2026-11-27 18:42:39.954 | SHELL: Redirect input from c55.in
+2026-11-27 18:42:39.959 | SHELL: Redirect input from c56.in
+2026-11-27 18:42:39.962 | SHELL: Redirect input from c57.in
+2026-11-27 18:42:39.967 | SHELL: Redirect input from c58.in
+2026-11-27 18:42:39.970 | SHELL: Redirect input from c59.in
+2026-11-27 18:42:39.973 | SHELL: Redirect input from c60.in
+2026-11-27 18:42:39.977 | SHELL: Redirect input from c61.in
+2026-11-27 18:42:39.980 | SHELL: Redirect input from c62.in
+2026-11-27 18:42:39.984 | SHELL: Redirect input from c63.in
+2026-11-27 18:42:39.987 | SHELL: Redirect input from c64.in
+2026-11-27 18:42:39.992 | SHELL: Redirect input from c65.in
+2026-11-27 18:42:39.996 | SHELL: Redirect input from c66.in
+2026-11-27 18:42:39.999 | SHELL: Redirect input from c67.in
+2026-11-27 18:42:40.000 | SHELL: Redirect input from c68.in
+2026-11-27 18:42:40.005 | SHELL: Redirect input from c69.in
+2026-11-27 18:42:40.006 | SHELL: Redirect input from c70.in
+2026-11-27 18:42:40.008 | SHELL: Redirect input from c71.in
+2026-11-27 18:42:40.012 | SHELL: Redirect input from c72.in
+2026-11-27 18:42:40.013 | SHELL: Redirect input from c73.in
+2026-11-27 18:42:40.016 | SHELL: Redirect input from c74.in
+2026-11-27 18:42:40.019 | SHELL: Redirect input from c75.in
+2026-11-27 18:42:40.020 | SHELL: Redirect input from c76.in
+2026-11-27 18:42:40.023 | SHELL: Redirect input from c77.in
+2026-11-27 18:42:40.026 | SHELL: Redirect input from c78.in
+2026-11-27 18:42:40.028 | SHELL: Redirect input from c79.in
+2026-11-27 18:42:40.031 | SHELL: Redirect input from c80.in
+2026-11-27 18:42:40.034 | SHELL: Redirect input from c81.in
+2026-11-27 18:42:40.035 | SHELL: Redirect input from c82.in
+2026-11-27 18:42:40.039 | SHELL: Redirect input from c83.in
+2026-11-27 18:42:40.041 | SHELL: Redirect input from c84.in
+2026-11-27 18:42:40.043 | SHELL: Redirect input from c85.in
+2026-11-27 18:42:40.047 | SHELL: Redirect input from c86.in
+2026-11-27 18:42:40.049 | SHELL: Redirect input from c87.in
+2026-11-27 18:42:40.052 | SHELL: Redirect input from c88.in
+2026-11-27 18:42:40.056 | SHELL: Redirect input from c89.in
+2026-11-27 18:42:40.059 | SHELL: Redirect input from c90.in
+2026-11-27 18:42:40.062 | SHELL: Redirect input from c91.in
+2026-11-27 18:42:40.063 | SHELL: Redirect input from c92.in
+2026-11-27 18:42:40.067 | SHELL: Redirect input from c93.in
+2026-11-27 18:42:40.070 | SHELL: Redirect input from c94.in
+2026-11-27 18:42:40.072 | SHELL: Redirect input from c95.in
+2026-11-27 18:42:40.075 | SHELL: Redirect input from c96.in
+2026-11-27 18:42:40.079 | SHELL: Redirect input from c97.in
+2026-11-27 18:42:40.082 | SHELL: Redirect input from c98.in
+2026-11-27 18:42:40.086 | SHELL: Redirect input from c99.in
+2026-11-27 18:42:40.088 | SHELL: Redirect input from c100.in
+2026-11-27 18:42:40.091 | SHELL: Redirect input from ba0.in
+2026-11-27 18:42:40.093 | SHELL: Redirect input from ba1.in
+2026-11-27 18:42:40.095 | SHELL: Redirect input from ba2.in
+2026-11-27 18:42:40.096 | SHELL: Redirect input from ba3.in
+2026-11-27 18:42:40.098 | SHELL: Redirect input from ba4.in
+2026-11-27 18:42:40.100 | SHELL: Redirect input from ba5.in
+2026-11-27 18:42:40.102 | SHELL: Redirect input from ba6.in
+2026-11-27 18:42:40.104 | SHELL: Redirect input from ba7.in
+2026-11-27 18:42:40.105 | SHELL: Redirect input from bc0.in
+2026-11-27 18:42:40.107 | SHELL: Redirect input from bc1.in
+2026-11-27 18:42:40.108 | SHELL: Redirect input from bc2.in
+2026-11-27 18:42:40.109 | SHELL: Redirect input from bc3.in
+2026-11-27 18:42:40.110 | SHELL: Redirect input from bc4.in
+2026-11-27 18:42:40.111 | SHELL: Redirect input from bc5.in
+2026-11-27 18:42:40.112 | SHELL: Redirect input from bc6.in
+2026-11-27 18:42:40.113 | SHELL: Redirect input from bc7.in
+2026-11-27 18:42:40.116 | SHELL: Redirect input from trace.in
+2026-11-27 18:42:40.124 | PCSPEAKER: Shutting down impulse model
+2026-11-27 18:42:40.124 | OPL: Shutting down OPL3
+2026-11-27 18:42:40.124 | SB16: Shutting down
+2026-11-27 18:42:40.233 | MPU-401: Shutting down
+2026-11-27 18:42:40.296 | CAPTURE: Image capturer shutting down
+2026-11-27 18:42:40.296 | DMA: Shutting down primary controller
+2026-11-27 18:42:40.296 | DMA: Shutting down secondary controller
+2026-11-27 18:42:40.298 | atexit
