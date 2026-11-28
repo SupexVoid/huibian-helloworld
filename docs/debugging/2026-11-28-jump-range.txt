@@ -1,0 +1,9 @@
+Date: 2026-11-28
+Case: isolated 8086 SHORT conditional-jump reproduction
+
+[short target too far]
+exit_code=1
+jump_bad.asm(9): Error! E043: Jump out of range
+[inverted short condition plus near jump]
+exit_code=0
+
