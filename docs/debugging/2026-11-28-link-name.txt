@@ -1,0 +1,16 @@
+Date: 2026-11-28
+Case: isolated EXTRN/CALL spelling mismatch against exported read_date
+
+[name_bad assembly]
+exit_code=0
+
+[name_bad link]
+exit_code=1
+file name_bad.obj(name_bad.obj): undefined symbol read_data
+Error! E2028: read_data is an undefined reference
+[name_ok assembly]
+exit_code=0
+
+[name_ok link]
+exit_code=0
+

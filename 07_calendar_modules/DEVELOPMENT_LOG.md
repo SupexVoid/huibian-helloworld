@@ -60,3 +60,21 @@ not_equal:
 改完以后重新汇编，退出码从 1 变成 0。以后代码加长了又碰到这种报错，可以先看跳转距离，别只盯着标签是不是少写了一个字母。
 
 这条是今天在独立副本中做的错误复现。完整报错和改完后的结果放在[短跳转记录](../docs/debugging/2026-11-28-jump-range.txt)。
+
+
+## 2026-11-28：名字只差一个字母，汇编过了，链接没过
+
+这次把 `read_date` 写成了 `read_data`，EXTRN 和 CALL 两处一起改了。比较容易忽略的一点是：WASM 这一步居然能过，因为它只知道这是个外部过程，名字到底有没有对应的实现，要到链接时才知道。
+
+链接时就报出来了：
+
+```text
+file name_bad.obj(name_bad.obj): undefined symbol read_data
+Error! E2028: read_data is an undefined reference
+```
+
+回头一对，输入模块 PUBLIC 导出的名字还是 `read_date`，根本没有 `read_data`。把声明和调用改回同一个名字后，重新汇编、链接，退出码都变成了 0。
+
+这个问题看着就是一个字母，但报错的位置已经到了链接阶段。以后碰到 `undefined reference`，先把 PUBLIC、EXTRN、CALL 三处名字挨个对一下，再看目标文件有没有漏掉。
+
+同样是在独立副本里复查的，[这里保留了汇编成功、链接失败、改正后链接成功的完整记录](../docs/debugging/2026-11-28-link-name.txt)。
