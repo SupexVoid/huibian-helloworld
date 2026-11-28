@@ -1,0 +1,10 @@
+Date: 2026-11-28
+Case: isolated copy of 08_salary/src/compute.asm
+Change: BYTE PTR destination with AX versus WORD PTR destination with AX
+
+[byte destination and AX]
+exit_code=1
+size_bad.asm(46): Error! E039: Operands must be the same size
+[word destination and AX]
+exit_code=0
+

@@ -209,3 +209,14 @@ marker  db 'TAIL', '$'
 | 八、工资表 | DWORD 收入、16 字节记录、TABLE 起始偏移、双字除法和十进制输出 | [本题日志](08_salary/DEVELOPMENT_LOG.md) |
 
 本次运行与问题观察分别保存在各题目录；统一验证摘要见[7445 次 DOS 执行记录](docs/debugging/2026-11-27-advanced-run.json)。原有实验记录继续保留原日期。
+
+
+## 2026-11-28：几个小报错，顺手记一下
+
+今天又拿独立副本试了三个小改动，顺便把排查过程写得更直接一点：
+
+- 条件跳得太远，报 `E043: Jump out of range`。改成反向条件短跳加近 JMP 后，汇编通过。见[实验七日志](07_calendar_modules/DEVELOPMENT_LOG.md)。
+- 把 `read_date` 写成 `read_data`，汇编能过，链接报 `E2028`。对齐 PUBLIC、EXTRN 和 CALL 的名字后，链接通过。
+- 把人均收入目标写成 BYTE PTR，但寄存器还是 AX，报 `E039`。确认字段是两个字节，改回 WORD PTR 后，汇编通过。见[工资计算日志](08_salary/DEVELOPMENT_LOG.md)。
+
+这些记录对应今天单独复现的报错，编译器和链接器的原始信息都单独保存了。遇到问题先分清是汇编阶段还是链接阶段，再对照具体那一行查，定位会快一些。
