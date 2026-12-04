@@ -1,0 +1,20 @@
+{
+  "programs": [
+    {
+      "name": "overflow",
+      "sources": [
+        "overflow.c",
+        "isr.asm"
+      ],
+      "stack": 4096
+    },
+    {
+      "name": "ovtrace",
+      "sources": [
+        "ovtrace.asm",
+        "isr.asm"
+      ],
+      "stack": 1024
+    }
+  ]
+}
