@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "05061649b1a36727dc24e254871a35443c04bab7",
+  "test_run_location": "separate workspace copy",
+  "steps": [
+    {
+      "step": "build_experiments_1_4",
+      "exit_code": 0
+    },
+    {
+      "step": "build_experiments_5_8",
+      "exit_code": 0
+    },
+    {
+      "step": "run_experiments_1_4",
+      "exit_code": 0
+    },
+    {
+      "step": "run_experiments_5_8",
+      "exit_code": 0
+    },
+    {
+      "step": "check_report_dates",
+      "exit_code": 0
+    },
+    {
+      "step": "check_salary_binary",
+      "exit_code": 0
+    },
+    {
+      "step": "trace_calls",
+      "exit_code": 0
+    },
+    {
+      "step": "date_regression_after_review",
+      "exit_code": 0
+    }
+  ],
+  "basic_dos_runs": 119,
+  "advanced_dos_runs": 7445,
+  "date_regression_dos_runs": 216,
+  "saved_result_test_groups": 15,
+  "date_regression_tests": 3,
+  "reproduced_executables": 18,
+  "all_executable_hashes_match": true,
+  "historical_summary_preserved": true,
+  "binaries": [
+    {
+      "path": "01_hello_world/bin/hello.exe",
+      "rebuilt_sha256": "93a53656f48159a896b8a90ca4f8cd5d7488218ed5a2efd3426f2e777df78d14",
+      "repository_sha256": "93a53656f48159a896b8a90ca4f8cd5d7488218ed5a2efd3426f2e777df78d14",
+      "match": true
+    },
+    {
+      "path": "02_ascii_table/bin/ascii_c.exe",
+      "rebuilt_sha256": "5b7ad43a9cdaad45e04a2116d19a6dfcd4cda46ca9eb65d0db818a71fc87e4a5",
+      "repository_sha256": "5b7ad43a9cdaad45e04a2116d19a6dfcd4cda46ca9eb65d0db818a71fc87e4a5",
+      "match": true
+    },
+    {
+      "path": "02_ascii_table/bin/ascjump.exe",
+      "rebuilt_sha256": "7e7b89c24f51d1af0b4d03187f7821e1a33ff3b5d88d76402afa4134b01e3bbe",
+      "repository_sha256": "7e7b89c24f51d1af0b4d03187f7821e1a33ff3b5d88d76402afa4134b01e3bbe",
+      "match": true
+    },
+    {
+      "path": "02_ascii_table/bin/ascloop.exe",
+      "rebuilt_sha256": "6e0a1288cd819baa63a16ca4e538804c9ed5ffb8c0142900709f3e15ddf877ee",
+      "repository_sha256": "6e0a1288cd819baa63a16ca4e538804c9ed5ffb8c0142900709f3e15ddf877ee",
+      "match": true
+    },
+    {
+      "path": "03_sum/bin/sum_c.exe",
+      "rebuilt_sha256": "37d0c443c11500d801b1c0a9d2cd90e8a91c81921908f019420174714ed68ebe",
+      "repository_sha256": "37d0c443c11500d801b1c0a9d2cd90e8a91c81921908f019420174714ed68ebe",
+      "match": true
+    },
+    {
+      "path": "03_sum/bin/sumdata.exe",
+      "rebuilt_sha256": "ba1c0ee0de6f5ca8608514893ff2d8467e55c2a433a1bf292bc5631b3fc62521",
+      "repository_sha256": "ba1c0ee0de6f5ca8608514893ff2d8467e55c2a433a1bf292bc5631b3fc62521",
+      "match": true
+    },
+    {
+      "path": "03_sum/bin/sumn.exe",
+      "rebuilt_sha256": "5b31be0d3c9edd9e19bf066b73b1f9f6dce5f7a58d47622ba70386e8fc9e7f91",
+      "repository_sha256": "5b31be0d3c9edd9e19bf066b73b1f9f6dce5f7a58d47622ba70386e8fc9e7f91",
+      "match": true
+    },
+    {
+      "path": "03_sum/bin/sumreg.exe",
+      "rebuilt_sha256": "4f9103f28ed92192065a01a4f81d14af9dc429f8578443584e283bfee0a62dca",
+      "repository_sha256": "4f9103f28ed92192065a01a4f81d14af9dc429f8578443584e283bfee0a62dca",
+      "match": true
+    },
+    {
+      "path": "03_sum/bin/sumstack.exe",
+      "rebuilt_sha256": "17d6ca8ddc23a48556c4cb0d5eb7553f440a16849dba4f9ec0ed21726c58dd4f",
+      "repository_sha256": "17d6ca8ddc23a48556c4cb0d5eb7553f440a16849dba4f9ec0ed21726c58dd4f",
+      "match": true
+    },
+    {
+      "path": "04_multiplication/bin/mult.exe",
+      "rebuilt_sha256": "815a0699a4acfc3f8f46a2045a9b17ef15ae9423ab4e756fdfe99019a6cd3062",
+      "repository_sha256": "815a0699a4acfc3f8f46a2045a9b17ef15ae9423ab4e756fdfe99019a6cd3062",
+      "match": true
+    },
+    {
+      "path": "04_multiplication/bin/mult_c.exe",
+      "rebuilt_sha256": "4472de82da05f94f4b1a3f1716056cc6bf1e6ded56c97f51691efaff41fa1cf3",
+      "repository_sha256": "4472de82da05f94f4b1a3f1716056cc6bf1e6ded56c97f51691efaff41fa1cf3",
+      "match": true
+    },
+    {
+      "path": "05_fibonacci/bin/fib.exe",
+      "rebuilt_sha256": "6f979112ee783b0ea19390e87397c4be2c0e06f83bde3548f514f57534db6d4b",
+      "repository_sha256": "6f979112ee783b0ea19390e87397c4be2c0e06f83bde3548f514f57534db6d4b",
+      "match": true
+    },
+    {
+      "path": "05_fibonacci/bin/fib_c.exe",
+      "rebuilt_sha256": "8640051b1bac0dd945322f1ed4b42b3c46389b638add13bc0cdf56355c2ff80d",
+      "repository_sha256": "8640051b1bac0dd945322f1ed4b42b3c46389b638add13bc0cdf56355c2ff80d",
+      "match": true
+    },
+    {
+      "path": "06_calendar/bin/calendar.exe",
+      "rebuilt_sha256": "20ea4bb6aad5664b691192ab33f926014a430ec3d86e1e2fe83682e0f84c5f05",
+      "repository_sha256": "20ea4bb6aad5664b691192ab33f926014a430ec3d86e1e2fe83682e0f84c5f05",
+      "match": true
+    },
+    {
+      "path": "06_calendar/bin/calendar_c.exe",
+      "rebuilt_sha256": "d8740358bbba367bfcfb424d1dbb4851c93cf2fe4d4aeb305ba37ba6b2ff6f20",
+      "repository_sha256": "d8740358bbba367bfcfb424d1dbb4851c93cf2fe4d4aeb305ba37ba6b2ff6f20",
+      "match": true
+    },
+    {
+      "path": "07_calendar_modules/bin/calltest.exe",
+      "rebuilt_sha256": "0377b8b52b9e05bde1b8675e8700e610df262443993f59a36c7b02e476c1bd12",
+      "repository_sha256": "0377b8b52b9e05bde1b8675e8700e610df262443993f59a36c7b02e476c1bd12",
+      "match": true
+    },
+    {
+      "path": "07_calendar_modules/bin/calmod.exe",
+      "rebuilt_sha256": "67e62a4079b03c705cee9ea5f37764529850deb82b3710bc00b6680d9b8056c5",
+      "repository_sha256": "67e62a4079b03c705cee9ea5f37764529850deb82b3710bc00b6680d9b8056c5",
+      "match": true
+    },
+    {
+      "path": "08_salary/bin/salary.exe",
+      "rebuilt_sha256": "e39e222143838ecd7452a210d217a305008dfb8885673690fd4e3cd34af62250",
+      "repository_sha256": "e39e222143838ecd7452a210d217a305008dfb8885673690fd4e3cd34af62250",
+      "match": true
+    }
+  ],
+  "status": "passed",
+  "validated_working_changes": {
+    "scripts/run_advanced.py": "654b2925f49536cea246089d8972dbaf50a2ac1d5f4b1117142629b7d2b7348d",
+    "tests/test_report_dates.py": "455c66f5987b2fea73cd947c6cc521542206515b53f1ce7a5fd0f2572e87f2c6"
+  }
+}

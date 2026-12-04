@@ -1,0 +1,92 @@
+Final reproduction record
+Date: 2026-12-04 (Asia/Shanghai)
+Method: separate copy without .git, .build, .run or __pycache__.
+
+[build_experiments_1_4]
+Built 01_hello_world/bin/hello.exe
+Built 02_ascii_table/bin/ascjump.exe
+Built 02_ascii_table/bin/ascloop.exe
+Built 02_ascii_table/bin/ascii_c.exe
+Built 03_sum/bin/sumdata.exe
+Built 03_sum/bin/sumn.exe
+Built 03_sum/bin/sumreg.exe
+Built 03_sum/bin/sumstack.exe
+Built 03_sum/bin/sum_c.exe
+Built 04_multiplication/bin/mult.exe
+Built 04_multiplication/bin/mult_c.exe
+exit_code=0
+
+[build_experiments_5_8]
+Built 05_fibonacci/bin/fib.exe
+Built 05_fibonacci/bin/fib_c.exe
+Built 06_calendar/bin/calendar.exe
+Built 06_calendar/bin/calendar_c.exe
+Built 07_calendar_modules/bin/calmod.exe
+Built 07_calendar_modules/bin/calltest.exe
+Built 08_salary/bin/salary.exe
+exit_code=0
+
+[run_experiments_1_4]
+Captured 119 real DOS program runs.
+test_all_one_hundred_input_values (__main__.AssignmentOutputTests.test_all_one_hundred_input_values) ... ok
+test_ascii_loop_and_conditional_and_c (__main__.AssignmentOutputTests.test_ascii_loop_and_conditional_and_c) ... ok
+test_debug_entered_com (__main__.AssignmentOutputTests.test_debug_entered_com) ... ok
+test_hello_exe (__main__.AssignmentOutputTests.test_hello_exe) ... ok
+test_invalid_input_retries_without_overflow (__main__.AssignmentOutputTests.test_invalid_input_retries_without_overflow) ... ok
+test_multiplication_assembly_and_c (__main__.AssignmentOutputTests.test_multiplication_assembly_and_c) ... ok
+test_sum_storage_variants_and_c (__main__.AssignmentOutputTests.test_sum_storage_variants_and_c) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.015s
+
+OK
+exit_code=0
+
+[run_experiments_5_8]
+Executing 7445 DOS programs; stage advanced-2a5e7b4659
+{"date": "2026-12-04", "scope": "all", "executed_programs": 7445, "fibonacci_inputs": 200, "calendar_months": 7200, "status": "passed"}
+test_calendar_full_range_and_invalid_input (__main__.AdvancedResults.test_calendar_full_range_and_invalid_input) ... ok
+test_calendar_modular (__main__.AdvancedResults.test_calendar_modular) ... ok
+test_calendar_single_and_c (__main__.AdvancedResults.test_calendar_single_and_c) ... ok
+test_fibonacci_all_inputs_and_large_value (__main__.AdvancedResults.test_fibonacci_all_inputs_and_large_value) ... ok
+test_fibonacci_invalid_input (__main__.AdvancedResults.test_fibonacci_invalid_input) ... ok
+test_real_near_far_stack_trace (__main__.AdvancedResults.test_real_near_far_stack_trace) ... ok
+test_salary_all_rows (__main__.AdvancedResults.test_salary_all_rows) ... ok
+test_salary_binary_layout (__main__.AdvancedResults.test_salary_binary_layout) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
+exit_code=0
+
+[check_report_dates]
+test_historical_record_is_unchanged (test_report_dates.ReportDateTests.test_historical_record_is_unchanged) ... ok
+test_new_record_is_written_under_its_own_date (test_report_dates.ReportDateTests.test_new_record_is_written_under_its_own_date) ... ok
+test_summary_uses_the_current_shanghai_date (test_report_dates.ReportDateTests.test_summary_uses_the_current_shanghai_date) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.361s
+
+OK
+exit_code=0
+
+[check_salary_binary]
+PASS: 21 binary records, 336 bytes, all fields and separators verified
+PASS: unsigned 32-bit decimal output including 0 and 4294967295
+exit_code=0
+
+[trace_calls]
+Captured 16 real register states; NEAR -2, FAR -4, CS/SP restored.
+exit_code=0
+
+[date_regression_after_review]
+test_historical_record_is_unchanged (test_report_dates.ReportDateTests.test_historical_record_is_unchanged) ... ok
+test_new_record_is_written_under_its_own_date (test_report_dates.ReportDateTests.test_new_record_is_written_under_its_own_date) ... ok
+test_summary_uses_the_current_shanghai_date (test_report_dates.ReportDateTests.test_summary_uses_the_current_shanghai_date) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.592s
+
+OK
+exit_code=0
