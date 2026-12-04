@@ -1,6 +1,7 @@
 """Run experiments 5-8 in DOSBox, checking results against independent Python oracles."""
 import argparse
 import calendar
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 import os
@@ -41,6 +42,7 @@ def main():
     parser.add_argument('--dosbox', required=True, type=Path)
     parser.add_argument('--only', choices=('5', '6', '7', '8', 'all'), default='all')
     args = parser.parse_args()
+    run_date = datetime.now(timezone(timedelta(hours=8))).date().isoformat()
     dosbox = args.dosbox.resolve()
     stage = ROOT / '.run' / ('advanced-' + uuid.uuid4().hex[:10])
     stage.mkdir(parents=True)
@@ -152,7 +154,7 @@ def main():
         save(FIB, 'invalid_cases.json', invalid_fib)
     for (folder, program), report in reports.items():
         report['output_sha256'] = report['output_sha256'].hexdigest()
-        report['date'] = '2026-11-27'
+        report['date'] = run_date
         report['program'] = program
         name = 'calendar_asm_cases.json' if program == 'calendar' else 'calendar_c_cases.json'
         if folder == MOD:
@@ -162,11 +164,13 @@ def main():
         if program != 'calendar_c':
             save(folder, 'calendar_validation.json', report)
         save(folder, 'invalid_cases.json', invalid_cal[folder])
-    summary = dict(date='2026-11-27', executed_programs=len(jobs),
+    summary = dict(date=run_date, scope=args.only, executed_programs=len(jobs),
                    fibonacci_inputs=len(fib_cases['fib']) + len(fib_cases['fib_c']),
                    calendar_months=sum(r['tested_months'] for r in reports.values()),
                    status='passed')
-    (ROOT / 'docs/debugging/2026-11-27-advanced-run.json').write_text(
+    report_dir = ROOT / 'docs/debugging'
+    report_dir.mkdir(parents=True, exist_ok=True)
+    (report_dir / f'{run_date}-advanced-run.json').write_text(
         json.dumps(summary, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(json.dumps(summary), flush=True)
     if args.only == 'all':
