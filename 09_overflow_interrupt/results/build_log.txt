@@ -1,0 +1,21 @@
+$ $WATCOM\binnt64\wcc.exe -q -0 -ms -od -d2 -bt=dos -fo=..\.build\overflow_c.obj overflow.c
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/overflow_c.disasm.txt ..\.build\overflow_c.obj
+
+$ $WATCOM\binnt64\wdis.exe -a -l=../results/overflow_c.generated.asm ..\.build\overflow_c.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\isr.obj isr.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/isr.disasm.txt ..\.build\isr.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=4096 option map=../results/overflow.map name ../bin/overflow.exe file ..\.build\overflow_c.obj file ..\.build\isr.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\ovtrace.obj ovtrace.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/ovtrace.disasm.txt ..\.build\ovtrace.obj
+
+$ $WATCOM\binnt64\wasm.exe -q -0 -fo=..\.build\isr.obj isr.asm
+
+$ $WATCOM\binnt64\wdis.exe -l=../results/isr.disasm.txt ..\.build\isr.obj
+
+$ $WATCOM\binnt64\wlink.exe system dos option quiet option stack=1024 option map=../results/ovtrace.map name ../bin/ovtrace.exe option nofarcalls file ..\.build\ovtrace.obj file ..\.build\isr.obj

@@ -1,0 +1,60 @@
+{
+  "captured_at": "2026-12-04T19:49:12.147165+08:00",
+  "runtime": "DOSBox Staging; core=normal (real 16-bit DOS executable)",
+  "binary_sha256": "9e3c6adad521aafdbd05c3054dd47b58186576a0ca88491c48d2cb7e110b4aef",
+  "oracle": "Independent Python integer arithmetic, unsigned carry/borrow and arithmetic FLAGS",
+  "boundary_values": [
+    -32768,
+    -32767,
+    -16384,
+    -1,
+    0,
+    1,
+    16384,
+    32766,
+    32767
+  ],
+  "boundary_cases": 162,
+  "random_seed": 8422916,
+  "random_cases": 100,
+  "expected_cases": 262,
+  "executed_cases": 262,
+  "demo_cases": 8,
+  "invalid_cases": 16,
+  "total_program_invocations": 279,
+  "cf_of_combinations": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "checks": [
+    "signed 32-bit repaired result",
+    "raw 16-bit result",
+    "CF and OF",
+    "INTO count equals OF",
+    "all six arithmetic FLAGS",
+    "IRET preserves FLAGS",
+    "balanced caller SP",
+    "six-byte interrupt frame",
+    "saved interrupt FLAGS",
+    "IF and TF cleared on handler entry",
+    "handler AX equals raw result",
+    "nonzero interrupt return CS:IP",
+    "original INT 4 vector restored",
+    "invalid input exits 2 before vector installation"
+  ],
+  "failures": 0
+}

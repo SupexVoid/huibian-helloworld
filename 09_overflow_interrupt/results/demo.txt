@@ -1,0 +1,11 @@
+VECTOR old=0070:00F4 new=01A3:0718 active=1
+CASE op=add a=32767 b=1 raw=8000 cf=0 of=1 hits=1 result=32768 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=8000
+CASE op=add a=-32768 b=-1 raw=7FFF cf=1 of=1 hits=1 result=-32769 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=7FFF
+CASE op=add a=-1 b=1 raw=0000 cf=1 of=0 hits=0 result=0 before=7257 after=7257 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000
+CASE op=add a=123 b=456 raw=0243 cf=0 of=0 hits=0 result=579 before=7212 after=7212 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000
+CASE op=sub a=-32768 b=1 raw=7FFF cf=0 of=1 hits=1 result=-32769 before=7A16 after=7A16 saved=7A16 entry=7816 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=7FFF
+CASE op=sub a=32767 b=-1 raw=8000 cf=1 of=1 hits=1 result=32768 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=8000
+CASE op=sub a=-1 b=1 raw=FFFE cf=0 of=0 hits=0 result=-2 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000
+CASE op=sub a=0 b=1 raw=FFFF cf=1 of=0 hits=0 result=-1 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000
+RESTORE ok=1 current=0070:00F4
+STATUS=PASS

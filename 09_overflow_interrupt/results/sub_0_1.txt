@@ -1,0 +1,4 @@
+VECTOR old=0070:00F4 new=01A3:0718 active=1
+CASE op=sub a=0 b=1 raw=FFFF cf=1 of=0 hits=0 result=-1 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000
+RESTORE ok=1 current=0070:00F4
+STATUS=PASS

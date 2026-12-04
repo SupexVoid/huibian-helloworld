@@ -1,0 +1,144 @@
+[
+  {
+    "argv": [
+      "add"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "sub",
+      "1"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "add",
+      "1",
+      "2",
+      "3"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "mul",
+      "1",
+      "2"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "add",
+      "32768",
+      "0"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "add",
+      "-32769",
+      "0"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "sub",
+      "0",
+      "32768"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "sub",
+      "0",
+      "-32769"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "add",
+      "abc",
+      "1"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "sub",
+      "1",
+      "1x"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "add",
+      "-",
+      "0"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "sub",
+      "0",
+      "+"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "add",
+      "--1",
+      "2"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "sub",
+      "1.0",
+      "2"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "add",
+      "99999999999999999999",
+      "1"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  },
+  {
+    "argv": [
+      "sub",
+      "0",
+      "-99999999999999999999"
+    ],
+    "output": "Invalid input: overflow [add|sub a b], operands -32768..32767.\r\n",
+    "exit_code": 2
+  }
+]

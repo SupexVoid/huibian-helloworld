@@ -1,0 +1,1574 @@
+[
+  {
+    "op": "add",
+    "a": -32768,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=-32768 raw=0000 cf=1 of=1 hits=1 result=-65536 before=7A47 after=7A47 saved=7A47 entry=7847 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32768,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=-32767 raw=0001 cf=1 of=1 hits=1 result=-65535 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=0001\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32768,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=-16384 raw=4000 cf=1 of=1 hits=1 result=-49152 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=4000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32768,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=-1 raw=7FFF cf=1 of=1 hits=1 result=-32769 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=7FFF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32768,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=0 raw=8000 cf=0 of=0 hits=0 result=-32768 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32768,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=1 raw=8001 cf=0 of=0 hits=0 result=-32767 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32768,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=16384 raw=C000 cf=0 of=0 hits=0 result=-16384 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32768,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=32766 raw=FFFE cf=0 of=0 hits=0 result=-2 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32768,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32768 b=32767 raw=FFFF cf=0 of=0 hits=0 result=-1 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=-32768 raw=0001 cf=1 of=1 hits=1 result=-65535 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=0001\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=-32767 raw=0002 cf=1 of=1 hits=1 result=-65534 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=0002\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=-16384 raw=4001 cf=1 of=1 hits=1 result=-49151 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=4001\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=-1 raw=8000 cf=1 of=0 hits=0 result=-32768 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=0 raw=8001 cf=0 of=0 hits=0 result=-32767 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=1 raw=8002 cf=0 of=0 hits=0 result=-32766 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=16384 raw=C001 cf=0 of=0 hits=0 result=-16383 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=32766 raw=FFFF cf=0 of=0 hits=0 result=-1 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -32767,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-32767 b=32767 raw=0000 cf=1 of=0 hits=0 result=0 before=7257 after=7257 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=-32768 raw=4000 cf=1 of=1 hits=1 result=-49152 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=4000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=-32767 raw=4001 cf=1 of=1 hits=1 result=-49151 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=4001\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=-16384 raw=8000 cf=1 of=0 hits=0 result=-32768 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=-1 raw=BFFF cf=1 of=0 hits=0 result=-16385 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=0 raw=C000 cf=0 of=0 hits=0 result=-16384 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=1 raw=C001 cf=0 of=0 hits=0 result=-16383 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=16384 raw=0000 cf=1 of=0 hits=0 result=0 before=7247 after=7247 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=32766 raw=3FFE cf=1 of=0 hits=0 result=16382 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -16384,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-16384 b=32767 raw=3FFF cf=1 of=0 hits=0 result=16383 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=-32768 raw=7FFF cf=1 of=1 hits=1 result=-32769 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=7FFF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=-32767 raw=8000 cf=1 of=0 hits=0 result=-32768 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=-16384 raw=BFFF cf=1 of=0 hits=0 result=-16385 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=-1 raw=FFFE cf=1 of=0 hits=0 result=-2 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=0 raw=FFFF cf=0 of=0 hits=0 result=-1 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=1 raw=0000 cf=1 of=0 hits=0 result=0 before=7257 after=7257 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=16384 raw=3FFF cf=1 of=0 hits=0 result=16383 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=32766 raw=7FFD cf=1 of=0 hits=0 result=32765 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -1,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-1 b=32767 raw=7FFE cf=1 of=0 hits=0 result=32766 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=-32768 raw=8000 cf=0 of=0 hits=0 result=-32768 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=-32767 raw=8001 cf=0 of=0 hits=0 result=-32767 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=-16384 raw=C000 cf=0 of=0 hits=0 result=-16384 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=-1 raw=FFFF cf=0 of=0 hits=0 result=-1 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=0 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=1 raw=0001 cf=0 of=0 hits=0 result=1 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=16384 raw=4000 cf=0 of=0 hits=0 result=16384 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=32766 raw=7FFE cf=0 of=0 hits=0 result=32766 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 0,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=0 b=32767 raw=7FFF cf=0 of=0 hits=0 result=32767 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=-32768 raw=8001 cf=0 of=0 hits=0 result=-32767 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=-32767 raw=8002 cf=0 of=0 hits=0 result=-32766 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=-16384 raw=C001 cf=0 of=0 hits=0 result=-16383 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=-1 raw=0000 cf=1 of=0 hits=0 result=0 before=7257 after=7257 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=0 raw=0001 cf=0 of=0 hits=0 result=1 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=1 raw=0002 cf=0 of=0 hits=0 result=2 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=16384 raw=4001 cf=0 of=0 hits=0 result=16385 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=32766 raw=7FFF cf=0 of=0 hits=0 result=32767 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1 b=32767 raw=8000 cf=0 of=1 hits=1 result=32768 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=8000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=-32768 raw=C000 cf=0 of=0 hits=0 result=-16384 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=-32767 raw=C001 cf=0 of=0 hits=0 result=-16383 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=-16384 raw=0000 cf=1 of=0 hits=0 result=0 before=7247 after=7247 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=-1 raw=3FFF cf=1 of=0 hits=0 result=16383 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=0 raw=4000 cf=0 of=0 hits=0 result=16384 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=1 raw=4001 cf=0 of=0 hits=0 result=16385 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=16384 raw=8000 cf=0 of=1 hits=1 result=32768 before=7A86 after=7A86 saved=7A86 entry=7886 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=8000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=32766 raw=BFFE cf=0 of=1 hits=1 result=49150 before=7A82 after=7A82 saved=7A82 entry=7882 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=BFFE\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16384,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16384 b=32767 raw=BFFF cf=0 of=1 hits=1 result=49151 before=7A86 after=7A86 saved=7A86 entry=7886 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=BFFF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=-32768 raw=FFFE cf=0 of=0 hits=0 result=-2 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=-32767 raw=FFFF cf=0 of=0 hits=0 result=-1 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=-16384 raw=3FFE cf=1 of=0 hits=0 result=16382 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=-1 raw=7FFD cf=1 of=0 hits=0 result=32765 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=0 raw=7FFE cf=0 of=0 hits=0 result=32766 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=1 raw=7FFF cf=0 of=0 hits=0 result=32767 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=16384 raw=BFFE cf=0 of=1 hits=1 result=49150 before=7A82 after=7A82 saved=7A82 entry=7882 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=BFFE\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=32766 raw=FFFC cf=0 of=1 hits=1 result=65532 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=FFFC\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32766,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32766 b=32767 raw=FFFD cf=0 of=1 hits=1 result=65533 before=7A92 after=7A92 saved=7A92 entry=7892 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=FFFD\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=-32768 raw=FFFF cf=0 of=0 hits=0 result=-1 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=-32767 raw=0000 cf=1 of=0 hits=0 result=0 before=7257 after=7257 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=-16384 raw=3FFF cf=1 of=0 hits=0 result=16383 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=-1 raw=7FFE cf=1 of=0 hits=0 result=32766 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=0 raw=7FFF cf=0 of=0 hits=0 result=32767 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=1 raw=8000 cf=0 of=1 hits=1 result=32768 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=8000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=16384 raw=BFFF cf=0 of=1 hits=1 result=49151 before=7A86 after=7A86 saved=7A86 entry=7886 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=BFFF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=32766 raw=FFFD cf=0 of=1 hits=1 result=65533 before=7A92 after=7A92 saved=7A92 entry=7892 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=FFFD\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32767,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32767 b=32767 raw=FFFE cf=0 of=1 hits=1 result=65534 before=7A92 after=7A92 saved=7A92 entry=7892 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=FFFE\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=-32768 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=-32767 raw=FFFF cf=1 of=0 hits=0 result=-1 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=-16384 raw=C000 cf=1 of=0 hits=0 result=-16384 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=-1 raw=8001 cf=1 of=0 hits=0 result=-32767 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=0 raw=8000 cf=0 of=0 hits=0 result=-32768 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=1 raw=7FFF cf=0 of=1 hits=1 result=-32769 before=7A16 after=7A16 saved=7A16 entry=7816 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=7FFF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=16384 raw=4000 cf=0 of=1 hits=1 result=-49152 before=7A06 after=7A06 saved=7A06 entry=7806 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=4000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=32766 raw=0002 cf=0 of=1 hits=1 result=-65534 before=7A12 after=7A12 saved=7A12 entry=7812 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=0002\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32768,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32768 b=32767 raw=0001 cf=0 of=1 hits=1 result=-65535 before=7A12 after=7A12 saved=7A12 entry=7812 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=0001\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=-32768 raw=0001 cf=0 of=0 hits=0 result=1 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=-32767 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=-16384 raw=C001 cf=1 of=0 hits=0 result=-16383 before=7283 after=7283 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=-1 raw=8002 cf=1 of=0 hits=0 result=-32766 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=0 raw=8001 cf=0 of=0 hits=0 result=-32767 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=1 raw=8000 cf=0 of=0 hits=0 result=-32768 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=16384 raw=4001 cf=0 of=1 hits=1 result=-49151 before=7A02 after=7A02 saved=7A02 entry=7802 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=4001\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=32766 raw=0003 cf=0 of=1 hits=1 result=-65533 before=7A16 after=7A16 saved=7A16 entry=7816 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=0003\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32767,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32767 b=32767 raw=0002 cf=0 of=1 hits=1 result=-65534 before=7A12 after=7A12 saved=7A12 entry=7812 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=0002\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=-32768 raw=4000 cf=0 of=0 hits=0 result=16384 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=-32767 raw=3FFF cf=0 of=0 hits=0 result=16383 before=7216 after=7216 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=-16384 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=-1 raw=C001 cf=1 of=0 hits=0 result=-16383 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=0 raw=C000 cf=0 of=0 hits=0 result=-16384 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=1 raw=BFFF cf=0 of=0 hits=0 result=-16385 before=7296 after=7296 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=16384 raw=8000 cf=0 of=0 hits=0 result=-32768 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=32766 raw=4002 cf=0 of=1 hits=1 result=-49150 before=7A12 after=7A12 saved=7A12 entry=7812 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=4002\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -16384,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-16384 b=32767 raw=4001 cf=0 of=1 hits=1 result=-49151 before=7A12 after=7A12 saved=7A12 entry=7812 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=4001\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=-32768 raw=7FFF cf=0 of=0 hits=0 result=32767 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=-32767 raw=7FFE cf=0 of=0 hits=0 result=32766 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=-16384 raw=3FFF cf=0 of=0 hits=0 result=16383 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=-1 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=0 raw=FFFF cf=0 of=0 hits=0 result=-1 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=1 raw=FFFE cf=0 of=0 hits=0 result=-2 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=16384 raw=BFFF cf=0 of=0 hits=0 result=-16385 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=32766 raw=8001 cf=0 of=0 hits=0 result=-32767 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -1,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-1 b=32767 raw=8000 cf=0 of=0 hits=0 result=-32768 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=-32768 raw=8000 cf=1 of=1 hits=1 result=32768 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=8000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=-32767 raw=7FFF cf=1 of=0 hits=0 result=32767 before=7217 after=7217 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=-16384 raw=4000 cf=1 of=0 hits=0 result=16384 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=-1 raw=0001 cf=1 of=0 hits=0 result=1 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=0 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=1 raw=FFFF cf=1 of=0 hits=0 result=-1 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=16384 raw=C000 cf=1 of=0 hits=0 result=-16384 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=32766 raw=8002 cf=1 of=0 hits=0 result=-32766 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 0,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=0 b=32767 raw=8001 cf=1 of=0 hits=0 result=-32767 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=-32768 raw=8001 cf=1 of=1 hits=1 result=32769 before=7A83 after=7A83 saved=7A83 entry=7883 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=8001\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=-32767 raw=8000 cf=1 of=1 hits=1 result=32768 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=8000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=-16384 raw=4001 cf=1 of=0 hits=0 result=16385 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=-1 raw=0002 cf=1 of=0 hits=0 result=2 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=0 raw=0001 cf=0 of=0 hits=0 result=1 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=1 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=16384 raw=C001 cf=1 of=0 hits=0 result=-16383 before=7283 after=7283 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=32766 raw=8003 cf=1 of=0 hits=0 result=-32765 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 1,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=1 b=32767 raw=8002 cf=1 of=0 hits=0 result=-32766 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=-32768 raw=C000 cf=1 of=1 hits=1 result=49152 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=C000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=-32767 raw=BFFF cf=1 of=1 hits=1 result=49151 before=7A97 after=7A97 saved=7A97 entry=7897 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=BFFF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=-16384 raw=8000 cf=1 of=1 hits=1 result=32768 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=8000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=-1 raw=4001 cf=1 of=0 hits=0 result=16385 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=0 raw=4000 cf=0 of=0 hits=0 result=16384 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=1 raw=3FFF cf=0 of=0 hits=0 result=16383 before=7216 after=7216 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=16384 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=32766 raw=C002 cf=1 of=0 hits=0 result=-16382 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 16384,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=16384 b=32767 raw=C001 cf=1 of=0 hits=0 result=-16383 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=-32768 raw=FFFE cf=1 of=1 hits=1 result=65534 before=7A83 after=7A83 saved=7A83 entry=7883 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=FFFE\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=-32767 raw=FFFD cf=1 of=1 hits=1 result=65533 before=7A83 after=7A83 saved=7A83 entry=7883 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=FFFD\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=-16384 raw=BFFE cf=1 of=1 hits=1 result=49150 before=7A83 after=7A83 saved=7A83 entry=7883 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=BFFE\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=-1 raw=7FFF cf=1 of=0 hits=0 result=32767 before=7217 after=7217 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=0 raw=7FFE cf=0 of=0 hits=0 result=32766 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=1 raw=7FFD cf=0 of=0 hits=0 result=32765 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=16384 raw=3FFE cf=0 of=0 hits=0 result=16382 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=32766 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32766,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32766 b=32767 raw=FFFF cf=1 of=0 hits=0 result=-1 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": -32768,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=-32768 raw=FFFF cf=1 of=1 hits=1 result=65535 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=FFFF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": -32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=-32767 raw=FFFE cf=1 of=1 hits=1 result=65534 before=7A83 after=7A83 saved=7A83 entry=7883 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=FFFE\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": -16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=-16384 raw=BFFF cf=1 of=1 hits=1 result=49151 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=BFFF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": -1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=-1 raw=8000 cf=1 of=1 hits=1 result=32768 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=8000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": 0,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=0 raw=7FFF cf=0 of=0 hits=0 result=32767 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": 1,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=1 raw=7FFE cf=0 of=0 hits=0 result=32766 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": 16384,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=16384 raw=3FFF cf=0 of=0 hits=0 result=16383 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": 32766,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=32766 raw=0001 cf=0 of=0 hits=0 result=1 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 32767,
+    "b": 32767,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=32767 b=32767 raw=0000 cf=0 of=0 hits=0 result=0 before=7246 after=7246 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 20775,
+    "b": 23764,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=20775 b=23764 raw=F453 cf=1 of=0 hits=0 result=-2989 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -8492,
+    "b": -1809,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-8492 b=-1809 raw=E5E5 cf=1 of=0 hits=0 result=-6683 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 14342,
+    "b": -15898,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=14342 b=-15898 raw=7620 cf=1 of=0 hits=0 result=30240 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -5341,
+    "b": -28806,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-5341 b=-28806 raw=7A9D cf=1 of=1 hits=1 result=-34147 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=7A9D\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -14691,
+    "b": -24519,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-14691 b=-24519 raw=2664 cf=0 of=0 hits=0 result=9828 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -15304,
+    "b": 25951,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-15304 b=25951 raw=5ED9 cf=0 of=1 hits=1 result=-41255 before=7A12 after=7A12 saved=7A12 entry=7812 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=5ED9\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 28175,
+    "b": 4521,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=28175 b=4521 raw=5C66 cf=0 of=0 hits=0 result=23654 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 2422,
+    "b": 2006,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=2422 b=2006 raw=01A0 cf=0 of=0 hits=0 result=416 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 19530,
+    "b": 21695,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=19530 b=21695 raw=A109 cf=0 of=1 hits=1 result=41225 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=A109\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -15331,
+    "b": -19770,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-15331 b=-19770 raw=76E3 cf=1 of=1 hits=1 result=-35101 before=7A13 after=7A13 saved=7A13 entry=7813 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=76E3\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -20593,
+    "b": 16994,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-20593 b=16994 raw=6D2D cf=0 of=1 hits=1 result=-37587 before=7A06 after=7A06 saved=7A06 entry=7806 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=6D2D\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -18900,
+    "b": -17056,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-18900 b=-17056 raw=F8CC cf=1 of=0 hits=0 result=-1844 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 27048,
+    "b": 1045,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=27048 b=1045 raw=6DBD cf=0 of=0 hits=0 result=28093 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -30282,
+    "b": 25936,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-30282 b=25936 raw=EF06 cf=0 of=0 hits=0 result=-4346 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 27371,
+    "b": 20626,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=27371 b=20626 raw=BB7D cf=0 of=1 hits=1 result=47997 before=7A86 after=7A86 saved=7A86 entry=7886 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=BB7D\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 18831,
+    "b": -10764,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=18831 b=-10764 raw=739B cf=1 of=0 hits=0 result=29595 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -7268,
+    "b": -27132,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-7268 b=-27132 raw=79A0 cf=1 of=1 hits=1 result=-34400 before=7A17 after=7A17 saved=7A17 entry=7817 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=79A0\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -28453,
+    "b": 6112,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-28453 b=6112 raw=78FB cf=0 of=1 hits=1 result=-34565 before=7A02 after=7A02 saved=7A02 entry=7802 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=78FB\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -5024,
+    "b": -13411,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-5024 b=-13411 raw=20C3 cf=0 of=0 hits=0 result=8387 before=7216 after=7216 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -27784,
+    "b": 2423,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-27784 b=2423 raw=9CEF cf=0 of=0 hits=0 result=-25361 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -24905,
+    "b": 29801,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-24905 b=29801 raw=1320 cf=1 of=0 hits=0 result=4896 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -10120,
+    "b": -31579,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-10120 b=-31579 raw=5D1D cf=1 of=1 hits=1 result=-41699 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=5D1D\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -19976,
+    "b": 23347,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-19976 b=23347 raw=56C5 cf=0 of=1 hits=1 result=-43323 before=7A06 after=7A06 saved=7A06 entry=7806 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=56C5\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 16796,
+    "b": -11104,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=16796 b=-11104 raw=163C cf=1 of=0 hits=0 result=5692 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -21709,
+    "b": -17207,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-21709 b=-17207 raw=67FC cf=1 of=1 hits=1 result=-38916 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=67FC\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 32730,
+    "b": 31341,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=32730 b=31341 raw=FA47 cf=0 of=1 hits=1 result=64071 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=FA47\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -7931,
+    "b": -21810,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-7931 b=-21810 raw=8BD3 cf=1 of=0 hits=0 result=-29741 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 18141,
+    "b": 28472,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=18141 b=28472 raw=D7A5 cf=1 of=0 hits=0 result=-10331 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 17641,
+    "b": 30839,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=17641 b=30839 raw=BD60 cf=0 of=1 hits=1 result=48480 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=BD60\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -15524,
+    "b": 18178,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-15524 b=18178 raw=7C5A cf=0 of=1 hits=1 result=-33702 before=7A06 after=7A06 saved=7A06 entry=7806 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=7C5A\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 25027,
+    "b": -29022,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=25027 b=-29022 raw=D321 cf=1 of=1 hits=1 result=54049 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=D321\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -26520,
+    "b": -25902,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-26520 b=-25902 raw=333A cf=1 of=1 hits=1 result=-52422 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=333A\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 6953,
+    "b": 29145,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=6953 b=29145 raw=A950 cf=1 of=0 hits=0 result=-22192 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 5546,
+    "b": -12982,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=5546 b=-12982 raw=4860 cf=1 of=0 hits=0 result=18528 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 19032,
+    "b": 21629,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=19032 b=21629 raw=F5DB cf=1 of=0 hits=0 result=-2597 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 9535,
+    "b": -7940,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=9535 b=-7940 raw=063B cf=1 of=0 hits=0 result=1595 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 3034,
+    "b": 16291,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=3034 b=16291 raw=4B7D cf=0 of=0 hits=0 result=19325 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 20537,
+    "b": -9532,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=20537 b=-9532 raw=7575 cf=1 of=0 hits=0 result=30069 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -18694,
+    "b": 3547,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-18694 b=3547 raw=C4D5 cf=0 of=0 hits=0 result=-15147 before=7292 after=7292 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -6710,
+    "b": -8952,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-6710 b=-8952 raw=08C2 cf=0 of=0 hits=0 result=2242 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -20826,
+    "b": -29432,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-20826 b=-29432 raw=3BAE cf=1 of=1 hits=1 result=-50258 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=3BAE\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 8716,
+    "b": 5871,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=8716 b=5871 raw=38FB cf=0 of=0 hits=0 result=14587 before=7212 after=7212 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 12159,
+    "b": 17230,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=12159 b=17230 raw=72CD cf=0 of=0 hits=0 result=29389 before=7212 after=7212 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 698,
+    "b": 11175,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=698 b=11175 raw=D713 cf=1 of=0 hits=0 result=-10477 before=7283 after=7283 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 6836,
+    "b": 8339,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=6836 b=8339 raw=FA21 cf=1 of=0 hits=0 result=-1503 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -13423,
+    "b": -17544,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-13423 b=-17544 raw=1019 cf=0 of=0 hits=0 result=4121 before=7212 after=7212 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -28147,
+    "b": 26927,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-28147 b=26927 raw=FB3C cf=0 of=0 hits=0 result=-1220 before=7296 after=7296 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 24060,
+    "b": 26105,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=24060 b=26105 raw=C3F5 cf=0 of=1 hits=1 result=50165 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=C3F5\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -14776,
+    "b": 14004,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-14776 b=14004 raw=FCFC cf=0 of=0 hits=0 result=-772 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -19372,
+    "b": -26481,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-19372 b=-26481 raw=1BC5 cf=0 of=0 hits=0 result=7109 before=7216 after=7216 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 10564,
+    "b": -24222,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=10564 b=-24222 raw=CAA6 cf=0 of=0 hits=0 result=-13658 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -14361,
+    "b": -30986,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-14361 b=-30986 raw=40F1 cf=0 of=0 hits=0 result=16625 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -15176,
+    "b": 7337,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-15176 b=7337 raw=E161 cf=0 of=0 hits=0 result=-7839 before=7292 after=7292 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -32036,
+    "b": -26297,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-32036 b=-26297 raw=E995 cf=1 of=0 hits=0 result=-5739 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -23808,
+    "b": -22261,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-23808 b=-22261 raw=F9F5 cf=1 of=0 hits=0 result=-1547 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -8996,
+    "b": 29240,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-8996 b=29240 raw=4F14 cf=1 of=0 hits=0 result=20244 before=7217 after=7217 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 28491,
+    "b": 27004,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=28491 b=27004 raw=05CF cf=0 of=0 hits=0 result=1487 before=7216 after=7216 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -13139,
+    "b": -26063,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-13139 b=-26063 raw=327C cf=0 of=0 hits=0 result=12924 before=7202 after=7202 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 2650,
+    "b": -7686,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=2650 b=-7686 raw=2860 cf=1 of=0 hits=0 result=10336 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 6131,
+    "b": -17437,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=6131 b=-17437 raw=5C10 cf=1 of=0 hits=0 result=23568 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 23011,
+    "b": -8536,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=23011 b=-8536 raw=388B cf=1 of=0 hits=0 result=14475 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -17941,
+    "b": -2473,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-17941 b=-2473 raw=C394 cf=1 of=0 hits=0 result=-15468 before=7283 after=7283 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -22356,
+    "b": -5269,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-22356 b=-5269 raw=9417 cf=1 of=0 hits=0 result=-27625 before=7297 after=7297 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -7983,
+    "b": 3801,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-7983 b=3801 raw=EFAA cf=0 of=0 hits=0 result=-4182 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -19882,
+    "b": 19762,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-19882 b=19762 raw=FF88 cf=0 of=0 hits=0 result=-120 before=7286 after=7286 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 1633,
+    "b": 25011,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=1633 b=25011 raw=6814 cf=0 of=0 hits=0 result=26644 before=7206 after=7206 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -7170,
+    "b": 25109,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-7170 b=25109 raw=4613 cf=1 of=0 hits=0 result=17939 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 21959,
+    "b": -11992,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=21959 b=-11992 raw=26EF cf=1 of=0 hits=0 result=9967 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -31332,
+    "b": 7787,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-31332 b=7787 raw=6731 cf=0 of=1 hits=1 result=-39119 before=7A02 after=7A02 saved=7A02 entry=7802 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=6731\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -29277,
+    "b": -1519,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-29277 b=-1519 raw=87B4 cf=1 of=0 hits=0 result=-30796 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -18739,
+    "b": 27798,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-18739 b=27798 raw=4A37 cf=0 of=1 hits=1 result=-46537 before=7A02 after=7A02 saved=7A02 entry=7802 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=4A37\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -29647,
+    "b": -21083,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-29647 b=-21083 raw=39D6 cf=1 of=1 hits=1 result=-50730 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=39D6\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 23263,
+    "b": 31095,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=23263 b=31095 raw=D456 cf=0 of=1 hits=1 result=54358 before=7A96 after=7A96 saved=7A96 entry=7896 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=D456\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 11749,
+    "b": -17167,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=11749 b=-17167 raw=70F4 cf=1 of=0 hits=0 result=28916 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 3049,
+    "b": -3452,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=3049 b=-3452 raw=1965 cf=1 of=0 hits=0 result=6501 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -183,
+    "b": 20797,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-183 b=20797 raw=AE0C cf=0 of=0 hits=0 result=-20980 before=7296 after=7296 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 23863,
+    "b": 2895,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=23863 b=2895 raw=51E8 cf=0 of=0 hits=0 result=20968 before=7216 after=7216 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 15885,
+    "b": 16718,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=15885 b=16718 raw=FCBF cf=1 of=0 hits=0 result=-833 before=7293 after=7293 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 17036,
+    "b": -20712,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=17036 b=-20712 raw=9374 cf=1 of=1 hits=1 result=37748 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=9374\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -7614,
+    "b": 247,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-7614 b=247 raw=E14B cf=0 of=0 hits=0 result=-7861 before=7296 after=7296 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -3510,
+    "b": 21000,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-3510 b=21000 raw=4452 cf=1 of=0 hits=0 result=17490 before=7213 after=7213 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -15831,
+    "b": 10890,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-15831 b=10890 raw=ECB3 cf=0 of=0 hits=0 result=-4941 before=7292 after=7292 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -7295,
+    "b": 6342,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-7295 b=6342 raw=CABB cf=0 of=0 hits=0 result=-13637 before=7296 after=7296 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 25770,
+    "b": -14171,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=25770 b=-14171 raw=2D4F cf=1 of=0 hits=0 result=11599 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 15508,
+    "b": -94,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=15508 b=-94 raw=3CF2 cf=1 of=0 hits=0 result=15602 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -17487,
+    "b": 23661,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-17487 b=23661 raw=5F44 cf=0 of=1 hits=1 result=-41148 before=7A16 after=7A16 saved=7A16 entry=7816 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=5F44\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -18853,
+    "b": -11150,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-18853 b=-11150 raw=8ACD cf=1 of=0 hits=0 result=-30003 before=7283 after=7283 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -29304,
+    "b": -30597,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-29304 b=-30597 raw=1603 cf=1 of=1 hits=1 result=-59901 before=7A17 after=7A17 saved=7A17 entry=7817 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=1603\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -3584,
+    "b": 13696,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-3584 b=13696 raw=2780 cf=1 of=0 hits=0 result=10112 before=7203 after=7203 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -26137,
+    "b": -26044,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-26137 b=-26044 raw=342B cf=1 of=1 hits=1 result=-52181 before=7A07 after=7A07 saved=7A07 entry=7807 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=342B\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 19343,
+    "b": -26158,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=19343 b=-26158 raw=B1BD cf=1 of=1 hits=1 result=45501 before=7A87 after=7A87 saved=7A87 entry=7887 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=B1BD\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 4209,
+    "b": -31798,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=4209 b=-31798 raw=8CA7 cf=1 of=1 hits=1 result=36007 before=7A93 after=7A93 saved=7A93 entry=7893 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=8CA7\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 21631,
+    "b": -29207,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=21631 b=-29207 raw=E268 cf=0 of=0 hits=0 result=-7576 before=7292 after=7292 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -18510,
+    "b": -10863,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-18510 b=-10863 raw=E221 cf=1 of=0 hits=0 result=-7647 before=7287 after=7287 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -2914,
+    "b": -31984,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-2914 b=-31984 raw=77AE cf=1 of=1 hits=1 result=-34898 before=7A03 after=7A03 saved=7A03 entry=7803 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=0041 isr_ax=77AE\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 8207,
+    "b": -20269,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=8207 b=-20269 raw=D0E2 cf=0 of=0 hits=0 result=-12062 before=7296 after=7296 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": 24538,
+    "b": -22420,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=24538 b=-22420 raw=B76E cf=1 of=1 hits=1 result=46958 before=7A93 after=7A93 saved=7A93 entry=7893 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=B76E\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": -25662,
+    "b": 20432,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=-25662 b=20432 raw=EB92 cf=0 of=0 hits=0 result=-5230 before=7282 after=7282 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "add",
+    "a": 29848,
+    "b": -5290,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=add a=29848 b=-5290 raw=5FEE cf=1 of=0 hits=0 result=24558 before=7207 after=7207 saved=0000 entry=0000 sp_before=166A sp_after=166A frame_sp=0000 cs=0000 ip=0000 isr_ax=0000\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  },
+  {
+    "op": "sub",
+    "a": -20119,
+    "b": 22378,
+    "output": "VECTOR old=0070:00F4 new=01A3:0718 active=1\r\nCASE op=sub a=-20119 b=22378 raw=59FF cf=0 of=1 hits=1 result=-42497 before=7A16 after=7A16 saved=7A16 entry=7816 sp_before=166A sp_after=166A frame_sp=1664 cs=01A3 ip=008D isr_ax=59FF\r\nRESTORE ok=1 current=0070:00F4\r\nSTATUS=PASS\r\n"
+  }
+]
