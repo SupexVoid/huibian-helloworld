@@ -1,0 +1,148 @@
+Module: ovtrace.asm
+GROUP: 'DGROUP' _DATA
+GROUP: 'HARNESS' HAR_CODE
+
+Segment: _DATA WORD USE16 00000054 bytes
+0000				trace_data:
+0000  00 00                                           ..
+0002				L$1:
+0002  00 00                                           ..
+0004				L$2:
+0004  00 00                                           ..
+0006				L$3:
+0006  00 00                                           ..
+0008				L$4:
+0008  00 00                                           ..
+000A				L$5:
+000A  00 00                                           ..
+000C				L$6:
+000C  00 00                                           ..
+000E				L$7:
+000E  00 00                                           ..
+0010				L$8:
+0010  00 00                                           ..
+0012				L$9:
+0012  00 00                                           ..
+0014				L$10:
+0014  00 00                                           ..
+0016				L$11:
+0016  00 00                                           ..
+0018				L$12:
+0018  00 00                                           ..
+001A				L$13:
+001A  00 00                                           ..
+001C				L$14:
+001C  00 00                                           ..
+001E				L$15:
+001E  00 00                                           ..
+0020				L$16:
+0020  4F 76 65 72 66 6C 6F 77 20 44 45 42 55 47 20 68 Overflow DEBUG h
+0030  61 72 6E 65 73 73 20 63 6F 6D 70 6C 65 74 65 3B arness complete;
+0040  20 76 65 63 74 6F 72 20 72 65 73 74 6F 72 65 64  vector restored
+0050  2E 0D 0A 24                                     ...$
+
+Segment: _STACK PARA USE16 00000400 bytes
+
+BSS Size: 1024 bytes
+
+Segment: HAR_CODE PARA USE16 000000A5 bytes
+0000				trace_start:
+0000  B8 00 00				mov		ax,DGROUP
+0003  8E D8				mov		ds,ax
+0005  B8 04 35				mov		ax,0x3504
+0008  CD 21				int		0x21
+000A  89 1E 00 00			mov		DGROUP:trace_data,bx
+000E  8C 06 02 00			mov		word ptr DGROUP:L$1,es
+
+Routine Size: 18 bytes,    Routine Base: HAR_CODE + 0000
+
+0012				before_install:
+0012  1E				push		ds
+0013  BA 00 00				mov		dx,offset overflow_isr_
+0016  B8 00 00				mov		ax,seg overflow_isr_
+0019  8E D8				mov		ds,ax
+001B  B8 04 25				mov		ax,0x2504
+001E  CD 21				int		0x21
+0020  1F				pop		ds
+0021  B8 04 35				mov		ax,0x3504
+0024  CD 21				int		0x21
+0026  89 1E 04 00			mov		DGROUP:L$2,bx
+002A  8C 06 06 00			mov		word ptr DGROUP:L$3,es
+002E  C7 06 00 00 00 00			mov		word ptr DGROUP:_ov_count,0x0000
+
+Routine Size: 34 bytes,    Routine Base: HAR_CODE + 0012
+
+0034				installed:
+0034  B8 02 02				mov		ax,0x0202
+0037  50				push		ax
+0038  9D				popf
+0039  B8 FF FF				mov		ax,0xffff
+003C  83 C0 01				add		ax,0x0001
+003F  9C				pushf
+0040  8F 06 0C 00			pop		word ptr DGROUP:L$6
+0044  89 26 10 00			mov		DGROUP:L$8,sp
+
+Routine Size: 20 bytes,    Routine Base: HAR_CODE + 0034
+
+0048				of0_into:
+0048  CE				into
+
+Routine Size: 1 bytes,    Routine Base: HAR_CODE + 0048
+
+0049				of0_after:
+0049  9C				pushf
+004A  8F 06 0E 00			pop		word ptr DGROUP:L$7
+004E  89 26 12 00			mov		DGROUP:L$9,sp
+0052  A1 00 00				mov		ax,DGROUP:_ov_count
+0055  A3 14 00				mov		DGROUP:L$10,ax
+0058  B8 02 02				mov		ax,0x0202
+005B  50				push		ax
+005C  9D				popf
+005D  B8 FF 7F				mov		ax,0x7fff
+0060  83 C0 01				add		ax,0x0001
+0063  9C				pushf
+0064  8F 06 16 00			pop		word ptr DGROUP:L$11
+0068  89 26 1A 00			mov		DGROUP:L$13,sp
+
+Routine Size: 35 bytes,    Routine Base: HAR_CODE + 0049
+
+006C				of1_into:
+006C  CE				into
+
+Routine Size: 1 bytes,    Routine Base: HAR_CODE + 006C
+
+006D				of1_after:
+006D  9C				pushf
+006E  8F 06 18 00			pop		word ptr DGROUP:L$12
+0072  89 26 1C 00			mov		DGROUP:L$14,sp
+0076  A1 00 00				mov		ax,DGROUP:_ov_count
+0079  A3 1E 00				mov		DGROUP:L$15,ax
+007C  1E				push		ds
+007D  8B 16 00 00			mov		dx,DGROUP:trace_data
+0081  A1 02 00				mov		ax,DGROUP:L$1
+0084  8E D8				mov		ds,ax
+0086  B8 04 25				mov		ax,0x2504
+0089  CD 21				int		0x21
+008B  1F				pop		ds
+008C  B8 04 35				mov		ax,0x3504
+008F  CD 21				int		0x21
+0091  89 1E 08 00			mov		DGROUP:L$4,bx
+0095  8C 06 0A 00			mov		word ptr DGROUP:L$5,es
+
+Routine Size: 44 bytes,    Routine Base: HAR_CODE + 006D
+
+0099				restored:
+0099  BA 20 00				mov		dx,offset DGROUP:L$16
+009C  B4 09				mov		ah,0x09
+009E  CD 21				int		0x21
+
+Routine Size: 7 bytes,    Routine Base: HAR_CODE + 0099
+
+00A0				trace_done:
+00A0  B8 00 4C				mov		ax,0x4c00
+00A3  CD 21				int		0x21
+
+Routine Size: 5 bytes,    Routine Base: HAR_CODE + 00A0
+
+No disassembly errors
+

@@ -1,0 +1,74 @@
+Open Watcom Linker Version 2.0 beta Oct 23 2026 05:36:00 (64-bit)
+Copyright (c) 2002-2026 The Open Watcom Contributors. All Rights Reserved.
+Portions Copyright (c) 1985-2002 Sybase, Inc. All Rights Reserved.
+Created on:       26/12/04 19:49:10
+Executable Image: ../bin/ovtrace.exe
+creating a DOS executable
+
+
+                        +------------+
+                        |   Groups   |
+                        +------------+
+
+Group                           Address              Size
+=====                           =======              ====
+
+DGROUP                          0000:0000            00000064
+HARNESS                         0047:0000            000000a5
+
+
+
+                        +--------------+
+                        |   Segments   |
+                        +--------------+
+
+Segment                Class          Group          Address         Size
+=======                =====          =====          =======         ====
+
+_DATA                  DATA           DGROUP         0000:0000       00000064
+_STACK                 STACK          AUTO           0007:0000       00000400
+HAR_CODE               CODE           HARNESS        0047:0000       000000a5
+_TEXT                  CODE           AUTO           0051:0006       00000046
+
+
+                        +----------------+
+                        |   Memory Map   |
+                        +----------------+
+
+* = unreferenced symbol
++ = symbol only referenced locally
+
+Address        Symbol
+=======        ======
+
+Module: ..\.build\ovtrace.obj(..\.build\ovtrace.obj)
+0000:0000*     trace_data
+0047:0000*     trace_start
+0047:0012*     before_install
+0047:0034*     installed
+0047:0048*     of0_into
+0047:0049*     of0_after
+0047:006c*     of1_into
+0047:006d*     of1_after
+0047:0099*     restored
+0047:00a0*     trace_done
+Module: ..\.build\isr.obj(..\.build\isr.obj)
+0000:0054      _ov_count
+0000:0056      _ov_saved_ip
+0000:0058      _ov_saved_cs
+0000:005a      _ov_saved_flags
+0000:005c      _ov_entry_flags
+0000:005e      _ov_frame_sp
+0000:0060*     _ov_saved_ax
+0000:0062      _ov_frame_ss
+0051:0006      overflow_isr_
+
+
+                        +-----------------------+
+                        |   Linker Statistics   |
+                        +-----------------------+
+
+Stack size:  0400 (1024.)
+Memory size:  055c (1372.)
+Entry point address: 0047:0000
+Link time: 00:00.01

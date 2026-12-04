@@ -1,0 +1,404 @@
+{
+  "source": "FreeDOS DEBUG.COM in DOSBox; raw transcript alongside this file",
+  "load_base": 1856,
+  "symbols": {
+    "trace_data": [
+      0,
+      0
+    ],
+    "trace_start": [
+      71,
+      0
+    ],
+    "before_install": [
+      71,
+      18
+    ],
+    "installed": [
+      71,
+      52
+    ],
+    "of0_into": [
+      71,
+      72
+    ],
+    "of0_after": [
+      71,
+      73
+    ],
+    "of1_into": [
+      71,
+      108
+    ],
+    "of1_after": [
+      71,
+      109
+    ],
+    "restored": [
+      71,
+      153
+    ],
+    "trace_done": [
+      71,
+      160
+    ],
+    "_ov_count": [
+      0,
+      84
+    ],
+    "_ov_saved_ip": [
+      0,
+      86
+    ],
+    "_ov_saved_cs": [
+      0,
+      88
+    ],
+    "_ov_saved_flags": [
+      0,
+      90
+    ],
+    "_ov_entry_flags": [
+      0,
+      92
+    ],
+    "_ov_frame_sp": [
+      0,
+      94
+    ],
+    "_ov_saved_ax": [
+      0,
+      96
+    ],
+    "_ov_frame_ss": [
+      0,
+      98
+    ],
+    "overflow_isr_": [
+      81,
+      6
+    ]
+  },
+  "commands": {
+    "initial": "r",
+    "before_install": "g 0787:0012",
+    "ivt_before": "d 0000:0010 l 4",
+    "installed": "g 0787:0034",
+    "ivt_installed": "d 0000:0010 l 4",
+    "of0_before": "g 0787:0048",
+    "of0_count_before": "d 0740:0054 l 2",
+    "of0_after": "t",
+    "of0_count_after": "d 0740:0054 l 2",
+    "of1_before": "g 0787:006C",
+    "isr_entry": "g 0791:0006",
+    "cpu_frame": "d ss:sp l 6",
+    "of1_after": "g 0787:006D",
+    "of1_count_after": "d 0740:0054 l 2",
+    "restored": "g 0787:0099",
+    "ivt_restored": "d 0000:0010 l 4",
+    "snapshots": "d 0740:0000 l 20",
+    "_ov_saved_ip": "d 0740:0056 l 2",
+    "_ov_saved_cs": "d 0740:0058 l 2",
+    "_ov_saved_flags": "d 0740:005A l 2",
+    "_ov_entry_flags": "d 0740:005C l 2",
+    "_ov_frame_sp": "d 0740:005E l 2",
+    "_ov_frame_ss": "d 0740:0062 l 2",
+    "_ov_saved_ax": "d 0740:0060 l 2",
+    "termination": "g",
+    "quit": "q"
+  },
+  "states": {
+    "initial": {
+      "ax": 0,
+      "bx": 0,
+      "cx": 908,
+      "dx": 0,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1840,
+      "es": 1840,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 0,
+      "flags_display": "NV UP EI PL ZR NA PE NC",
+      "instruction": "0787:0000 B84007            MOV     AX,0740"
+    },
+    "before_install": {
+      "ax": 13572,
+      "bx": 244,
+      "cx": 908,
+      "dx": 0,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 112,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 18,
+      "flags_display": "NV UP EI PL ZR NA PE NC",
+      "instruction": "0787:0012 1E                PUSH    DS"
+    },
+    "installed": {
+      "ax": 13572,
+      "bx": 6,
+      "cx": 908,
+      "dx": 6,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 1937,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 52,
+      "flags_display": "NV UP EI PL ZR NA PE NC",
+      "instruction": "0787:0034 B80202            MOV     AX,0202"
+    },
+    "of0_before": {
+      "ax": 0,
+      "bx": 6,
+      "cx": 908,
+      "dx": 6,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 1937,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 72,
+      "flags_display": "NV UP EI PL ZR AC PE CY",
+      "instruction": "0787:0048 CE                INTO"
+    },
+    "of0_after": {
+      "ax": 0,
+      "bx": 6,
+      "cx": 908,
+      "dx": 6,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 1937,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 73,
+      "flags_display": "NV UP EI PL ZR AC PE CY",
+      "instruction": "0787:0049 9C                PUSHF"
+    },
+    "of1_before": {
+      "ax": 32768,
+      "bx": 6,
+      "cx": 908,
+      "dx": 6,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 1937,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 108,
+      "flags_display": "OV UP EI NG NZ AC PE NC",
+      "instruction": "0787:006C CE                INTO"
+    },
+    "isr_entry": {
+      "ax": 32768,
+      "bx": 6,
+      "cx": 908,
+      "dx": 6,
+      "sp": 1018,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 1937,
+      "ss": 1863,
+      "cs": 1937,
+      "ip": 6,
+      "flags_display": "OV UP DI NG NZ AC PE NC",
+      "instruction": "0791:0006 55                PUSH    BP"
+    },
+    "of1_after": {
+      "ax": 32768,
+      "bx": 6,
+      "cx": 908,
+      "dx": 6,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 1937,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 109,
+      "flags_display": "OV UP EI NG NZ AC PE NC",
+      "instruction": "0787:006D 9C                PUSHF"
+    },
+    "restored": {
+      "ax": 13572,
+      "bx": 244,
+      "cx": 908,
+      "dx": 244,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 112,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 153,
+      "flags_display": "OV UP EI NG NZ AC PE NC",
+      "instruction": "0787:0099 BA2000            MOV     DX,0020"
+    }
+  },
+  "memory_words": {
+    "ivt_before": [
+      244,
+      112
+    ],
+    "ivt_installed": [
+      6,
+      1937
+    ],
+    "of0_count_before": [
+      0
+    ],
+    "of0_count_after": [
+      0
+    ],
+    "cpu_frame": [
+      109,
+      1927,
+      2710
+    ],
+    "of1_count_after": [
+      1
+    ],
+    "ivt_restored": [
+      244,
+      112
+    ],
+    "snapshots": [
+      244,
+      112,
+      6,
+      1937,
+      244,
+      112,
+      599,
+      599,
+      1024,
+      1024,
+      0,
+      2710,
+      2710,
+      1024,
+      1024,
+      1
+    ],
+    "_ov_saved_ip": [
+      109
+    ],
+    "_ov_saved_cs": [
+      1927
+    ],
+    "_ov_saved_flags": [
+      2710
+    ],
+    "_ov_entry_flags": [
+      2198
+    ],
+    "_ov_frame_sp": [
+      1018
+    ],
+    "_ov_frame_ss": [
+      1863
+    ],
+    "_ov_saved_ax": [
+      32768
+    ]
+  },
+  "into_t_probe": {
+    "before": {
+      "ax": 32768,
+      "bx": 6,
+      "cx": 908,
+      "dx": 6,
+      "sp": 1024,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 1937,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 108,
+      "flags_display": "OV UP EI NG NZ AC PE NC",
+      "instruction": "0787:006C CE                INTO"
+    },
+    "after_t": {
+      "ax": 32768,
+      "bx": 6,
+      "cx": 908,
+      "dx": 6,
+      "sp": 1022,
+      "bp": 0,
+      "si": 0,
+      "di": 0,
+      "ds": 1856,
+      "es": 1937,
+      "ss": 1863,
+      "cs": 1927,
+      "ip": 110,
+      "flags_display": "OV UP EI NG NZ AC PE NC",
+      "instruction": "0787:006E 8F061800          POP     WORD PTR [0018]                DS:0018=0000"
+    },
+    "stack_after_t": [
+      2966,
+      16568,
+      36359
+    ],
+    "ivt_restored": [
+      244,
+      112
+    ],
+    "saved_flags": [
+      2966
+    ],
+    "entry_flags": [
+      2198
+    ]
+  },
+  "checks": {
+    "ivt_4_at_0000_0010_installed": true,
+    "ivt_4_restored": true,
+    "dos_35_readback_matches_ivt": true,
+    "of0_into_did_not_enter": true,
+    "of0_cf1_of0": true,
+    "of1_cf0_of1": true,
+    "of1_into_entered_once": true,
+    "cpu_pushed_exactly_6_bytes": true,
+    "cpu_frame_ip_cs_flags": true,
+    "entry_if_cleared": true,
+    "entry_if_tf_cleared_recorded": true,
+    "iret_cs_ip_sp_restored": true,
+    "iret_flags_restored": true,
+    "case_sp_restored": true,
+    "isr_frame_record_matches_cpu": true,
+    "arithmetic_ax_preserved": true,
+    "normal_termination": true,
+    "t_probe_restored_and_terminated": true,
+    "t_probe_tf_saved_then_cleared_on_entry": true
+  }
+}

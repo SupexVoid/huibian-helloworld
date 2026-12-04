@@ -1,0 +1,30 @@
+-r
+AX=0000 BX=0000 CX=038C DX=0000 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0730 ES=0730 SS=0747 CS=0787 IP=0000 NV UP EI PL ZR NA PE NC 
+0787:0000 B84007            MOV     AX,0740
+-g 0787:006C
+AX=8000 BX=0006 CX=038C DX=0006 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0791 SS=0747 CS=0787 IP=006C OV UP EI NG NZ AC PE NC 
+0787:006C CE                INTO
+-t
+AX=8000 BX=0006 CX=038C DX=0006 SP=03FE BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0791 SS=0747 CS=0787 IP=006E OV UP EI NG NZ AC PE NC 
+0787:006E 8F061800          POP     WORD PTR [0018]                DS:0018=0000
+-d ss:sp l 6
+0747:03F0                         -                  96 0B               ..
+0747:0400  B8 40 07 8E            -                        .@..
+-g 0787:0099
+AX=3504 BX=00F4 CX=038C DX=00F4 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0070 SS=0747 CS=0787 IP=0099 OV UP EI NG NZ AC PE NC 
+0787:0099 BA2000            MOV     DX,0020
+-d 0000:0010 l 4
+0000:0010  F4 00 70 00            -                        ..p.
+-d 0740:005A l 2
+0740:0050                         -      96 0B                       ..
+-d 0740:005C l 2
+0740:0050                         -            96 08                   ..
+-g
+Overflow DEBUG harness complete; vector restored.
+
+Program terminated normally (0000)
+-q

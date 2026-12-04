@@ -1,0 +1,72 @@
+-r
+AX=0000 BX=0000 CX=038C DX=0000 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0730 ES=0730 SS=0747 CS=0787 IP=0000 NV UP EI PL ZR NA PE NC 
+0787:0000 B84007            MOV     AX,0740
+-g 0787:0012
+AX=3504 BX=00F4 CX=038C DX=0000 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0070 SS=0747 CS=0787 IP=0012 NV UP EI PL ZR NA PE NC 
+0787:0012 1E                PUSH    DS
+-d 0000:0010 l 4
+0000:0010  F4 00 70 00            -                        ..p.
+-g 0787:0034
+AX=3504 BX=0006 CX=038C DX=0006 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0791 SS=0747 CS=0787 IP=0034 NV UP EI PL ZR NA PE NC 
+0787:0034 B80202            MOV     AX,0202
+-d 0000:0010 l 4
+0000:0010  06 00 91 07            -                        ....
+-g 0787:0048
+AX=0000 BX=0006 CX=038C DX=0006 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0791 SS=0747 CS=0787 IP=0048 NV UP EI PL ZR AC PE CY 
+0787:0048 CE                INTO
+-d 0740:0054 l 2
+0740:0050              00 00      -                            ..
+-t
+AX=0000 BX=0006 CX=038C DX=0006 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0791 SS=0747 CS=0787 IP=0049 NV UP EI PL ZR AC PE CY 
+0787:0049 9C                PUSHF
+-d 0740:0054 l 2
+0740:0050              00 00      -                            ..
+-g 0787:006C
+AX=8000 BX=0006 CX=038C DX=0006 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0791 SS=0747 CS=0787 IP=006C OV UP EI NG NZ AC PE NC 
+0787:006C CE                INTO
+-g 0791:0006
+AX=8000 BX=0006 CX=038C DX=0006 SP=03FA BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0791 SS=0747 CS=0791 IP=0006 OV UP DI NG NZ AC PE NC 
+0791:0006 55                PUSH    BP
+-d ss:sp l 6
+0747:03F0                         -      6D 00 87 07 96 0A           m.....
+-g 0787:006D
+AX=8000 BX=0006 CX=038C DX=0006 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0791 SS=0747 CS=0787 IP=006D OV UP EI NG NZ AC PE NC 
+0787:006D 9C                PUSHF
+-d 0740:0054 l 2
+0740:0050              01 00      -                            ..
+-g 0787:0099
+AX=3504 BX=00F4 CX=038C DX=00F4 SP=0400 BP=0000 SI=0000 DI=0000 
+DS=0740 ES=0070 SS=0747 CS=0787 IP=0099 OV UP EI NG NZ AC PE NC 
+0787:0099 BA2000            MOV     DX,0020
+-d 0000:0010 l 4
+0000:0010  F4 00 70 00            -                        ..p.
+-d 0740:0000 l 20
+0740:0000  F4 00 70 00 06 00 91 07-F4 00 70 00 57 02 57 02 ..p.......p.W.W.
+0740:0010  00 04 00 04 00 00 96 0A-96 0A 00 04 00 04 01 00 ................
+-d 0740:0056 l 2
+0740:0050                    6D 00-                              m.
+-d 0740:0058 l 2
+0740:0050                         -87 07                           ..
+-d 0740:005A l 2
+0740:0050                         -      96 0A                       ..
+-d 0740:005C l 2
+0740:0050                         -            96 08                   ..
+-d 0740:005E l 2
+0740:0050                         -                  FA 03               ..
+-d 0740:0062 l 2
+0740:0060        47 07            -                          G.
+-d 0740:0060 l 2
+0740:0060  00 80                  -                        ..
+-g
+Overflow DEBUG harness complete; vector restored.
+
+Program terminated normally (0000)
+-q
