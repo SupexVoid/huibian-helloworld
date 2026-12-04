@@ -235,3 +235,10 @@ marker  db 'TAIL', '$'
 接着换到一个独立目录，把旧 OBJ 和运行缓存都排除掉，重新汇编、链接了 18 个 EXE。逐个对 SHA-256，和仓库里的文件全部一致。基础程序跑了 119 次，高级程序跑了 7445 次，日期回归另跑了 216 次，结果都正常；工资表内存和近远调用记录也一起核对了。
 
 最后补了[材料索引与复现说明](SUBMISSION.md)，把每题源码、结果和调试记录的入口放到同一张表里。这样翻材料时可以顺着找，校验保存结果和实际重跑程序的命令也分开写清楚了。[本次命令输出](docs/debugging/2026-12-04-reproduction.txt)和[含散列的报告](docs/debugging/2026-12-04-reproduction.json)一并保留。
+
+
+## 2026-12-04：实验九的 INTO 与中断现场
+
+新增 [实验九日志](09_overflow_interrupt/DEVELOPMENT_LOG.md)，记录内联汇编与符号名核对、WCC 参数报错、DOSBox 条件重定向清空结束标记，以及 DEBUG 的 T 单步停点和 TF 干扰。算术检查与中断现场分别保存原始输出，确认 32 位答案、FLAGS/SP 和原向量恢复。
+
+本题 279 次 DOS 程序调用、六组离线检查及 19 项 DEBUG 检查通过；原有基本七组、高级八组和工资表布局检查也再次通过。没有改动实验一至八的源码或二进制文件。具体输入、指令和中断帧见[本题结果](09_overflow_interrupt/results/validation.json)与[单步说明](09_overflow_interrupt/DEBUG_NOTES.md)。

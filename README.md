@@ -1,10 +1,10 @@
 # 8086 汇编语言实验
 
-本实验以 8086 指令系统和 DOS 中断为基础，分别研究字符串输出、双重循环、整数求和、乘法运算与过程调用。通过汇编程序、C 程序及反汇编分析，观察寄存器、数据段、堆栈和控制转移指令的使用。
+本实验以 8086 指令系统和 DOS 中断为基础，分别研究字符串输出、双重循环、整数求和、乘法运算、过程调用以及溢出中断处理。通过汇编程序、C 程序及反汇编分析，观察寄存器、数据段、堆栈和控制转移指令的使用。
 
 ## 材料索引与最新复核
 
-[材料与复现说明](SUBMISSION.md) 按八项实验汇总源码、可执行文件、运行记录和调试证据，并列出离线校验与重新构建步骤。2026-12-04 的独立复核重建了 18 个 EXE，散列均与仓库一致，基本及高级实验合计 7564 次程序运行通过。详细结果见[复核报告](docs/debugging/2026-12-04-reproduction.json)。
+[材料与复现说明](SUBMISSION.md) 按九项实验汇总源码、可执行文件、运行记录和调试证据，并列出离线校验与重新构建步骤。2026-12-04 的独立复核重建了 18 个 EXE，散列均与仓库一致，基本及高级实验合计 7564 次程序运行通过。详细结果见[复核报告](docs/debugging/2026-12-04-reproduction.json)。该报告范围为实验一至八；实验九另有 [279 次 DOS 运行摘要](09_overflow_interrupt/results/validation.json)和 [19 项中断现场检查](09_overflow_interrupt/results/overflow_trace_states.json)。
 
 ## 实验内容
 
@@ -18,6 +18,7 @@
 | 六、公历月历 | [06_calendar](06_calendar) | 1900～2099 公历；双代码段；寄存器、数据段与栈传参；C 反汇编 |
 | 七、多模块月历 | [07_calendar_modules](07_calendar_modules) | 四个独立模块；PUBLIC/EXTRN；宏；近、远调用与跳转的机器码比较 |
 | 八、工资计算 | [08_salary](08_salary) | 21 年数据；16 字节 TABLE 记录；DWORD 收入与除法；模块化输出 |
+| 九、溢出中断 | [09_overflow_interrupt](09_overflow_interrupt) | C 内联汇编；INTO 与自定义 INT 4；IRET、向量恢复；32 位精确结果 |
 
 ## 实验环境
 
@@ -95,3 +96,15 @@ python scripts/verify_advanced.py
 ```powershell
 python scripts/verify.py
 ```
+
+
+## 实验九的构建与中断观察
+
+```powershell
+python 09_overflow_interrupt/scripts/build.py --watcom C:\WATCOM
+python 09_overflow_interrupt/scripts/capture.py --dosbox C:\DOSBox\dosbox.exe
+python 09_overflow_interrupt/scripts/trace.py --dosbox C:\DOSBox\dosbox.exe --debug C:\FreeDOS\DEBUG.COM
+python 09_overflow_interrupt/scripts/verify.py
+```
+
+主程序通过 C 内联汇编执行 ADD/SUB、INTO 和 ADC/SBB，16 位有符号窄位溢出后得到精确的 32 位结果。共享 ISR 保存寄存器并以 IRET 返回，程序退出前恢复原向量。实验附真实 DOS 输出、IVT 与六字节中断帧、C 反汇编中文注释，以及硬件、操作系统和 C/Java/Python 的[背景比较](09_overflow_interrupt/BACKGROUND.md)。实验九独立增加两个 EXE，详细原理和验证范围见[本题报告](09_overflow_interrupt/README.md)。
